@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Muhammad Salman | Automotive Software &amp; Full-Stack Engineer</title>
-<meta name="description" content="Hannover-based software engineer with an M.Sc. from TU Chemnitz. Explore six interactive projects in automotive testing, .NET, Python, React, Angular and machine learning.">
+<meta name="description" content="Hannover-based software engineer with an M.Sc. from TU Chemnitz. Explore eight interactive projects in automotive testing, .NET, Python, React, Angular and machine learning.">
 <meta name="theme-color" content="#102729">
 <style>
 :root{--ink:#102729;--paper:#f6f7f2;--muted:#506463;--teal:#006d5f;--mint:#baf298;--line:#d4ded7}
@@ -71,7 +71,7 @@ footer{border-top:1px solid #ffffff30;padding:24px 0;font-size:14px}footer a{col
 <h1>Muhammad<br><span>Salman</span></h1>
 <h3>Automotive software &amp; full-stack engineer</h3>
 <p>I build tools that help engineers test vehicle software and understand simulation data. At TU Chemnitz, I connected a Unity driving simulator to C# APIs, Python experiments and SQL databases.</p>
-<div class="actions"><a class="btn lime" href="#work">Explore six projects ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/">LinkedIn</a><a href="https://github.com/salmankm9202">GitHub</a></div>
+<div class="actions"><a class="btn lime" href="#work">Explore eight projects ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/">LinkedIn</a><a href="https://github.com/salmankm9202">GitHub</a></div>
 </div>
 <figure><div class="row"><small>DriveSpec / Synthetic data</small><output id="time"></output></div>
 <div class="row" style="margin-top:14px"><b>Speed tracking</b><small>km/h</small></div>
@@ -91,8 +91,8 @@ footer{border-top:1px solid #ffffff30;padding:24px 0;font-size:14px}footer a{col
 </div></div>
 <div class="wrap">
 <section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Engineering projects</h2>
-<p class="lead">Explore six interactive tools using synthetic data. BrakeTrace processes your own CSV files in the browser. The other demos use precomputed reports, with local APIs available in the source repositories.</p>
-<div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">React</button><button aria-pressed="false">Angular</button></div>
+<p class="lead">Explore eight interactive projects. Investigate sensor alerts, plan deliveries or analyze driving data in your browser. The five report explorers use precomputed synthetic examples. Their repositories include local APIs for custom datasets.</p>
+<div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button><button aria-pressed="false">React</button><button aria-pressed="false">Angular</button></div>
 <div id="cards" class="grid"></div>
 </section>
 <section id="experience" class="two">
@@ -162,6 +162,8 @@ $('input').oninput=()=>{
 $('input').oninput()
 
 const projects=[
+['FleetSignal','Fleet health and incident review','Investigate sensor deviations across 16 simulated vehicles. Compare signal histories, assign an owner and follow a case from investigation to resolution.','React|TypeScript|Recharts|C#|Python|SQLite','Automotive','#d7e6f2'],
+['RouteFoundry','Delivery route planning','Place stops on a synthetic map, change van capacity or shift length and see which deliveries fit. Compare route distances and export a dispatch manifest.','Angular|Node.js|Fastify|SQLite','Logistics','#d5ebe0'],
 ['DriveSpec','Speed tracking validation','Compare commanded and measured speed, switch to absolute error and jump directly to each sustained failure. Try three tolerances to see how the verdict changes.','Angular|TypeScript|ASP.NET Core|Python|SQLite','Automotive','#d7e6f2'],
 ['CanScopeLab','CAN bus timing diagnostics','Inspect 867 synthetic frames across eight CAN identifiers. Locate late messages, check payload sizes and compare deadline settings between reports.','React|C#|Python|SQLite','Automotive','#d4ede3'],
 ['LapDeltaLab','Lap telemetry comparison','Compare simulated laps recorded at different sample rates. Inspect interpolated sector splits to see where the candidate lost 719 milliseconds.','React|ASP.NET Core|Python|SQLite','Automotive','#dbe9dd'],

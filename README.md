@@ -2,6 +2,6 @@
 
 [Open the portfolio](https://salmankm9202.github.io/)
 
-Six self-contained demonstrations built with React and Angular. The five API-backed demos present precomputed synthetic reports. Their repositories include .NET and Python sources to run the full workflow locally. BrakeTrace supports offline CSV analysis.
+Eight interactive applications built with React and Angular. FleetSignal and RouteFoundry use browser storage in their hosted demos. BrakeTrace analyzes CSV files locally. Five reporting tools use synthetic examples with backends available in the linked repositories.
 
-The contact form opens an email draft for the visitor to review and send. No form data is submitted to a third-party form service.
+The contact form opens a draft in the visitor’s email app.
