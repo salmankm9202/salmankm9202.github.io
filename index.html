@@ -148,20 +148,72 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 @media(prefers-reduced-motion:reduce){.enter{animation:none!important}}
 @media print{#spotlight,#lab,.ribbon svg{display:none}#top,.dark{background:white}.hero h1,.hero h1 span{color:black}.hero h1{font-size:32px}.hero{padding:10px 0}.ribbon div{display:block}article[hidden]{display:block}}
 </style>
-<div class="dark" id="top"><div class="wrap">
+<style>:root{--teal:#116b67;--paper:#f6f8f6;--line:#d5e1df;--ink:#10283c}
+#top{--fg:#f7faf7;--soft:#b9ced8;--accent:#94e0cd;--edge:#ffffff26;color:var(--fg);background:radial-gradient(ellipse at 87% 30%,#1a4958,transparent 55%),linear-gradient(120deg,#091626,#10263b)}
+#top.day{--fg:#10283c;--soft:#405969;--accent:#116b67;--edge:#12334427;background:radial-gradient(ellipse at 82% 36%,#c3e5e2,transparent 54%),#f9faf6}
+#top header,#top .ribbon,#top .ribbon div{border-color:var(--edge)}
+#top header a:not(.logo),#top .hero>div:first-child h3,#top h1,#top .hero .actions a:not(.btn),#top .ribbon b{color:var(--fg)}
+#top .hero p,#top .ribbon small{color:var(--soft)}
+#top .hero h1 span,#top header nav a:hover,#top .hero .badge{color:var(--accent)}
+#top .badge{background:#62b4a619;border:1px solid var(--edge)}
+#top .dot{background:var(--accent)}
+#top .logo,#top .lime{background:var(--accent);color:#0c2331;box-shadow:none}
+#top.day .logo,#top.day .lime{color:white}
+#top .outline,#mode{border:1px solid var(--edge);background:transparent;color:var(--fg)}
+#mode{border-radius:50%;width:42px;height:42px;font-size:20px}
+#top header>div{display:flex;align-items:center;gap:9px}
+#top .ribbon svg{background:#73b7ad22;color:var(--accent)}
+#spotlight{border:1px solid #a7d1d643;box-shadow:0 28px 64px -28px #0009;background:#0c2336}
+#spotlight .base{background:#10263a;padding:16px 5% 18px}
+#spotlight .slide{background:#10263a;cursor:zoom-in}
+#spotlight #art{aspect-ratio:720/440;object-fit:cover;filter:saturate(.74)}
+#spotlight .index span,#autoplay{background:#08192ddb}
+#spotlight .bottom a{color:#96e0cf;font-size:14px}
+#spotlight .bottom{justify-content:space-between;gap:6px}
+#spotlight #dots{gap:4px}
+#dots button{width:clamp(15px,1.8vw,25px);padding:0}
+#dots button[aria-pressed=true]:before{background:#8bdec8}
+#rail{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:14px}
+#rail button{padding:2px;border:1px solid transparent;border-radius:9px;background:transparent;opacity:.6;transition:opacity .25s,transform .25s}
+#rail img{display:block;width:100%;aspect-ratio:1.65;border-radius:6px;object-fit:cover}
+#rail button:hover,#rail button[aria-pressed=true]{opacity:1;border-color:#98e6d4;transform:translateY(-2px)}
+#spotlight .round:hover{background:#26655f}
+#top .hero{padding-block:50px}
+#top .hero .actions{flex-wrap:wrap}
+#top .hero .cvlink{border-bottom:1px solid var(--accent)}
+#demo{padding:0;border:0;border-radius:18px;background:white;color:var(--ink);width:min(1400px,96vw);height:92dvh;max-width:98vw;max-height:96dvh;overflow:hidden}
+#demo[open]{display:flex;flex-direction:column}
+#demo::backdrop{background:#06121edb;backdrop-filter:blur(6px)}
+#demo div{display:flex;align-items:center;gap:14px;padding:12px 16px;font-size:14px}
+#demo strong{margin-right:auto}#demo button{font-size:23px;width:36px;border-radius:50%;background:#e4f3ef;color:#123}
+#demo iframe{border:0;width:100%;flex:1}
+#cards .save{background:#ecf4f2;color:#135c56;padding:8px 12px;border-radius:25px;margin-left:auto}
+#cards .save[aria-pressed=true]{background:#134743;color:white}
+#cards .actions{flex-wrap:wrap;gap:12px}
+#cards article{transition:box-shadow .25s,transform .25s}
+#cards article:hover{box-shadow:0 16px 38px #103f4919;transform:translateY(-3px)}
+.dark:not(#top),.study{background:linear-gradient(135deg,#0b1b30,#164353)}
+@media(max-width:880px){#top .hero{padding-block:28px}#top .hero>div:first-child p{margin-block:12px}#top header nav{order:3;width:100%;justify-content:space-between}}
+@media(max-width:500px){#spotlight .bottom a{font-size:12px}#spotlight h3{font-size:19px}#spotlight .description{font-size:12px}#demo div{font-size:12px;gap:7px;padding:9px}#rail{gap:2px}#top .hero .actions{gap:12px}#top .hero .badge{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+#projectSearch{width:min(100%,420px);padding:13px 16px;background:white;border:1px solid #adbeda;border-radius:14px;color:#10213a;font:inherit}#counter{display:inline-block;padding:12px;color:#34506d}
+.study{color:white;padding:clamp(15px,3vw,32px);border-radius:24px;align-self:start}.study table{width:100%;font-size:clamp(11px,1.4vw,16px);border-collapse:collapse;text-align:right}.study :is(td,th){padding:14px 0;border-bottom:1px solid #ffffff36}.study th:first-child{text-align:left}.study strong{font-size:32px;color:#94e0cd}.study p{color:#e0ebff;font-size:15px;margin:12px 0}.study summary{cursor:pointer;color:#98e0cf;margin-top:18px}
+@media(max-width:640px){#top header nav{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}#top .hero .actions{display:grid;grid-template-columns:auto auto;justify-content:start;gap:13px 24px;justify-items:center}}
+@media print{#top{--fg:black;--soft:black;--accent:#10534e;background:white}#mode,.save{display:none}}
+</style><div class="dark" id="top"><div class="wrap">
 <header><a class="logo" href="#top" aria-label="Muhammad Salman home">MS</a>
 <nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#thesis">Thesis</a><a href="resume.html">Résumé</a></nav>
-<a class="btn outline" href="#contact">Contact me</a></header>
+<div><button id="mode" aria-label="Switch to light header">☀</button><a class="btn outline" href="#contact">Contact me</a></div></header>
 <main class="hero"><div><div class="badge"><span class="dot"></span>Open to work · Germany, Austria &amp; Switzerland</div>
 <h1>Muhammad<br><span>Salman.</span></h1>
 <h3>Automotive software &amp; full-stack engineer</h3>
 <p>I build automotive test tools, simulation dashboards and data pipelines with C# and Python. Explore my work in vehicle diagnostics, logistics and machine learning.</p>
-<div class="actions"><a class="btn lime" href="#work">View projects ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2M5 9v10h3V9zm1.5-5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M10 9v10h3v-5.2c0-3 4-3.3 4 0V19h3v-6c0-5-5-5-7-2.7V9Z" fill-rule="evenodd"/></svg>LinkedIn</a><a href="https://github.com/salmankm9202"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.6V20c-3 .6-3.7-1.3-3.7-1.3-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.5 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3 1a10 10 0 0 1 5.6 0c2.1-1.3 3-1 3-1 .6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5 5.5.4.3.7 1 .7 2v2.9c0 .4.2.7.8.6A11 11 0 0 0 12 1Z"/></svg>GitHub</a></div>
+<div class="actions"><a class="btn lime" href="#work">View projects ↓</a><a class="cvlink" href="Muhammad_Salman_Resume.pdf" download>Résumé ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2M5 9v10h3V9zm1.5-5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M10 9v10h3v-5.2c0-3 4-3.3 4 0V19h3v-6c0-5-5-5-7-2.7V9Z" fill-rule="evenodd"/></svg>LinkedIn</a><a href="https://github.com/salmankm9202"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.6V20c-3 .6-3.7-1.3-3.7-1.3-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.5 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3 1a10 10 0 0 1 5.6 0c2.1-1.3 3-1 3-1 .6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5 5.5.4.3.7 1 .7 2v2.9c0 .4.2.7.8.6A11 11 0 0 0 12 1Z"/></svg>GitHub</a></div>
 </div>
 <div id="spotlight" role="region" aria-roledescription="carousel" aria-label="Featured engineering projects" tabindex="0">
 <div class="slide">
 <img id="art" src="fleet-art.svg" width="720" height="440" style="height:auto" alt="Silver sports coupe with voltage and vibration sensors" draggable="false">
-<div class="index"><span>FEATURED &nbsp; / &nbsp; <b id="count">01</b> — 03</span><button id="autoplay" aria-label="Pause slideshow"></button></div>
+<div class="index"><span>FEATURED &nbsp; / &nbsp; <b id="count">01</b> — 06</span><button id="autoplay" aria-label="Pause slideshow"></button></div>
 </div>
 <div class="base">
 <div class="row"><div id="caption" aria-live="off"><h3><a id="projectName" href="FleetSignal.html">FleetSignal</a></h3>
@@ -170,7 +222,7 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 <button class="round" id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
 <button class="round" id="next" aria-label="Next project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12H20m-7-7 7 7-7 7"/></svg></button>
 </div></div>
-<div class="bottom"><div id="dots"></div><a href="FleetSignal.html" id="openProject">Try interactive demo →</a></div>
+<div class="bottom"><div id="dots"></div><a href="FleetSignal.html" id="openProject">Open live demo ↗</a></div><div id="rail" aria-label="Choose a featured project"></div>
 </div></div>
 </main>
 <div class="ribbon"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><small>Location</small><b>Hannover, Germany · Open to relocation</b></div>
@@ -180,7 +232,7 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 <div class="wrap">
 <section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Project showcase</h2>
 <p class="lead">Twelve interactive demos, from fleet monitoring to air-quality prediction. Each project includes source code and synthetic data.</p>
-<input type="search" id="projectSearch" placeholder="Search by project, skill or tool" aria-label="Search projects"><span id="counter" role="status"></span><div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button></div>
+<input type="search" id="projectSearch" placeholder="Search by project, skill or tool" aria-label="Search projects"><span id="counter" role="status"></span><div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button><button aria-pressed="false">Saved</button></div>
 <div id="cards" class="grid"></div>
 <div id="lab"><div><div class="eyebrow">Interactive example · DriveSpec</div>
 <h2>When does a speed mismatch matter?</h2>
@@ -253,12 +305,28 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 <div class="actions"><button class="btn" type="submit">Open email draft →</button><button type="button" id="copy">Copy message</button></div>
 <p>Opens your email app for review. Send the message there, or copy it into your preferred email service.</p><output id="status" role="status"></output></form></section>
 <footer class="wrap"><span>Muhammad Salman · Hannover, Germany</span><button onclick="window.print()">Print profile</button><a href="#top">Back to top ↑</a></footer></div>
-<script>
+<dialog id="demo" aria-labelledby="demoTitle"><div><strong id="demoTitle"></strong><a id="expand" href="#">Full page ↗</a><button id="exitDemo" aria-label="Close demo">×</button></div><iframe id="frame" title="Interactive demo"></iframe></dialog><script>
 
 const $=s=>document.querySelector(s)
+function scene(n){
+ const titles=['EV CHARGING','TEST COVERAGE','BENCH SCHEDULE']
+ const values=['24 → 88%','84%','230 min']
+ const notes=['Target battery level','Requirements verified','Simulated run time']
+ let art=''
+ for(let i=0;i<13;i++){
+  let x=345+i*24,h=[62,85,101,64,48,42,71,121,145,163,188,206,219][i]
+  if(n===0)art+='<rect x="'+x+'" y="'+(345-h)+'" width="16" height="'+h+'" rx="6" fill="url(#bar)"/>'
+ }
+ if(n===1)for(let i=0;i<25;i++)art+='<rect x="'+(376+i%5*52)+'" y="'+(116+Math.floor(i/5)*49)+'" width="42" height="39" rx="8" fill="'+([3,9,15,22].includes(i)?'#f9b07d':'#71e7ce')+'" opacity="'+(.6+i%3*.17)+'"/>'
+ if(n===2)for(let i=0;i<6;i++)art+='<rect x="'+(344+[0,83,174,33,140,202][i])+'" y="'+(140+i*35)+'" width="'+[79,113,126,104,58,96][i]+'" height="24" rx="6" fill="'+['#8fe5cf','#99befa','#fbc19a'][i%3]+'"/>'
+ return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0d294b"/><stop offset="1" stop-color="'+['#12645e','#35457f','#24557c'][n]+'"/></linearGradient><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#96ffe4"/><stop offset="1" stop-color="#48a8ae"/></linearGradient><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="white" opacity=".2"/></pattern></defs><rect width="720" height="440" fill="url(#g)"/><rect width="720" height="440" fill="url(#p)"/><g font-family="Arial" fill="white"><text x="46" y="174" font-size="17" letter-spacing="3">'+titles[n]+'</text><text x="42" y="247" font-weight="bold" font-size="60">'+values[n]+'</text><text x="46" y="289" font-size="19">'+notes[n]+'</text><text x="46" y="394" font-size="14" letter-spacing="2">SYNTHETIC SCENARIO</text></g>'+art+'</svg>')
+}
 const featured=[
  ['FleetSignal','Fleet health & incident review','fleet-art.svg','Silver sports coupe with voltage and vibration sensors'],
+ ['ChargeWindow','Overnight EV charging planner',scene(0),'Example EV battery target of 88 percent'],
+ ['TraceMatrixLab','Requirements and test coverage',scene(1),'21 of 25 requirements verified'],
  ['RouteFoundry','Delivery route optimization','route-art.svg','Three delivery routes from a shared depot'],
+ ['BenchQueue','Shared test bench scheduling',scene(2),'Example test schedule of 230 minutes'],
  ['AirShiftML','Air-quality spike prediction','air-art.svg','Layered curves showing a rare pollution spike']
 ]
 const slider=$('#spotlight')
@@ -288,6 +356,7 @@ function display(index,manual=false){
    el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter')
  }
  Array.from($('#dots').children).forEach((dot,i)=>dot.setAttribute('aria-pressed',idx===i))
+ Array.from($('#rail').children).forEach((b,i)=>b.setAttribute('aria-pressed',idx===i))
  schedule()
 }
 featured.forEach(([name,,src],i)=>{
@@ -296,7 +365,10 @@ featured.forEach(([name,,src],i)=>{
  btn.setAttribute('aria-pressed',i===0)
  btn.onclick=()=>display(i,true)
  $('#dots').append(btn)
- const img=new Image();img.src=src
+ const img=new Image();img.src=src;img.alt=''
+ const tile=document.createElement('button')
+ tile.title=name;tile.setAttribute('aria-label','Preview '+name);tile.setAttribute('aria-pressed',i===0)
+ tile.onclick=btn.onclick;tile.append(img);$('#rail').append(tile)
 })
 $('#prev').onclick=()=>display(idx-1,true)
 $('#next').onclick=()=>display(idx+1,true)
@@ -362,10 +434,10 @@ function filterCards(){
  const group=$('.filters button[aria-pressed=true]').textContent
  let n=0
  for(const a of document.querySelectorAll('#cards article')){
- a.hidden=(group!=='All projects'&&!a.dataset.group.includes(group))||!a.textContent.toLowerCase().includes(searchBox.value.trim().toLowerCase())
+ a.hidden=(group==='Saved'?!saved.has(a.dataset.id):group!=='All projects'&&!a.dataset.group.includes(group))||!a.textContent.toLowerCase().includes(searchBox.value.trim().toLowerCase())
  if(!a.hidden)n++
  }
- $('#counter').textContent=n+' of '+projects.length+' projects'
+ $('#counter').textContent=n?n+' of '+projects.length+' projects':group==='Saved'?'No matches. Save projects using ☆ Save.':'No matches. Try a different search.'
 }
 searchBox.oninput=filterCards
 document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
@@ -373,6 +445,50 @@ document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
  filterCards()
 })
 filterCards()
+const storePref=(k,v)=>{try{localStorage.setItem('ms:'+k,v)}catch{}}
+const pref=k=>{try{return localStorage.getItem('ms:'+k)}catch{return null}}
+function theme(day){
+ $('#top').classList.toggle('day',day)
+ $('#mode').textContent=day?'☾':'☀'
+ $('#mode').setAttribute('aria-label',day?'Switch to dark header':'Switch to light header')
+}
+theme(pref('theme')==='day')
+$('#mode').onclick=()=>{const day=!$('#top').classList.contains('day');theme(day);storePref('theme',day?'day':'night')}
+const saved=new Set((pref('saved')||'').split(',').filter(Boolean))
+const dialog=$('#demo'),frame=$('#frame')
+function launch(id){
+ autoplay(false)
+ $('#demoTitle').textContent=id
+ frame.title=id+' interactive demo'
+ frame.src=$('#expand').href=id+'.html'
+ dialog.showModal()
+ document.body.style.overflow='hidden'
+}
+dialog.onclose=()=>{frame.src='about:blank';document.body.style.overflow=''}
+$('#exitDemo').onclick=()=>dialog.close()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+function intercept(link,id){
+ link.onclick=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();launch(id())}}
+}
+intercept($('#openProject'),()=>featured[idx][0])
+$('.slide').onclick=e=>{if(!e.target.closest('button'))launch(featured[idx][0])}
+for(const [i,[id,title,,stack]] of projects.entries()){
+ const card=$('#cards').children[i]
+ card.dataset.id=id
+ for(const a of card.querySelectorAll('a[href="'+id+'.html"]'))intercept(a,()=>id)
+ const button=document.createElement('button')
+ button.className='save'
+ function refresh(){
+  button.textContent=saved.has(id)?'★ Saved':'☆ Save'
+  button.setAttribute('aria-pressed',saved.has(id))
+  button.setAttribute('aria-label','Save '+id)
+ }
+ refresh()
+ button.onclick=()=>{if(saved.has(id))saved.delete(id);else saved.add(id);storePref('saved',[...saved].join(','));refresh();filterCards()}
+ card.querySelector('.actions').append(button)
+}
+filterCards()
+
 const form=$('#contactForm')
 function message(){
  const data=new FormData(form)
@@ -393,4 +509,5 @@ $('#copy').onclick=async()=>{
  catch{$('#status').textContent=text;$('#status').style.whiteSpace='pre-wrap'}
 }
 </script></html>
+
 
