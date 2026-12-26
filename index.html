@@ -2,75 +2,150 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Muhammad Salman | Automotive Software Engineer</title>
-<meta name="description" content="Engineering projects by Muhammad Salman in C#, ASP.NET Core, Python, automotive testing, telemetry and machine learning.">
+<title>Muhammad Salman | Automotive Software &amp; Full-Stack Engineer</title>
+<meta name="description" content="Hannover-based software engineer with an M.Sc. from TU Chemnitz. Explore six interactive projects in automotive testing, .NET, Python, React, Angular and machine learning.">
+<meta name="theme-color" content="#102729">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f9f9f5;color:#152b2b;font:16px/1.55 Arial,Helvetica,sans-serif}
-.wrap{width:min(1140px,90%);margin:auto}nav,header,.line,footer,.tools{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-header{padding:26px 0;border-bottom:1px solid #ced6cf}a{color:inherit;text-decoration:none;font-weight:600}a:hover{text-decoration:underline;text-underline-offset:5px}
-.logo{display:inline-grid;place-items:center;background:#0c5549;color:white;width:42px;height:42px;border-radius:13px;font-size:18px;letter-spacing:-1px}
-nav{font-size:14px;gap:26px}.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:5%;padding:82px 0 88px}
-small,.tag{font:12px/1.5 monospace;text-transform:uppercase;letter-spacing:1.3px;color:#266154}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(56px,6.7vw,92px);line-height:.99;letter-spacing:-.075em;margin:18px 0 22px}h1 span{color:#10715c}
-h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.06em;margin:12px 0}h3{font-size:25px;letter-spacing:-1px;line-height:1.25}
-p{color:#475c59}.hero p{font-size:19px;max-width:490px}.cta{display:inline-block;border-radius:30px;background:#124b41;color:#fff;padding:13px 22px;margin:24px 20px 0 0}
-figure{margin:0;background:#0e302e;color:white;padding:26px;border-radius:20px;box-shadow:0 18px 38px #182c2515;min-width:0}
-figure small{color:#b9d4cb}figure b{font-size:22px}figure svg{width:100%;display:block;margin:14px 0}figure output{color:#beef91;font:15px monospace}input{width:100%;accent-color:#c2ef96}figcaption{font-size:13px;color:#d4e4df}
-section{padding:54px 0;border-top:1px solid #ced6cf}button{cursor:pointer;font:inherit;color:inherit;background:transparent;border:0;font-weight:bold;padding:0}
-.tools{gap:7px;margin:24px 0;justify-content:flex-start}.tools button{font-size:14px;padding:8px 16px;border:1px solid #c4d1ca;border-radius:26px;font-weight:500}
-.tools button[aria-pressed=true]{background:#143e37;color:white}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-article{overflow:hidden;background:white;border-radius:17px;border:1px solid #dae2dc;display:flex;flex-direction:column}
-article[hidden]{display:none}article .copy{padding:24px;display:flex;flex-direction:column;flex:1;gap:12px}
-article .line{margin-top:auto;padding-top:18px;border-top:1px solid #e2e9e4;font-size:14px}
-.shot{background:var(--tint);padding:24px 8% 0;display:block;overflow:hidden;aspect-ratio:2/1;width:100%}
-.shot img{display:block;width:100%;border-radius:9px;box-shadow:0 6px 22px #073b3220;transition:.25s}
-.shot:hover img{transform:translateY(-5px)}article .tag{font-size:11px;letter-spacing:1px}
-article .stack{font-size:13px;color:#08735d;margin-bottom:6px}
-dialog{padding:8px;border:0;border-radius:12px;max-width:94vw;background:white;color:#142724}dialog img{display:block;max-height:80vh;max-width:90vw}dialog button{padding:9px 15px}
-dialog::backdrop{background:#041c1ce0}.about{display:grid;grid-template-columns:1fr 1.4fr;gap:5%}.entry{padding:19px 0;border-bottom:1px solid #d4ddd7}.entry p{margin-top:6px}
-footer{padding:36px 0;border-top:1px solid #ccd6d0;font-size:14px}
-@media(max-width:820px){.hero,.about{grid-template-columns:1fr;gap:30px}.hero{padding:44px 0}.grid{grid-template-columns:1fr}nav{gap:14px}figure{padding:18px}section{padding:36px 0}.hero p{font-size:17px}h1{font-size:clamp(50px,13vw,74px)}.cta{margin-right:10px;padding:12px 16px}.hero a{font-size:14px}}
+:root{--ink:#102729;--paper:#f6f7f2;--muted:#506463;--teal:#006d5f;--mint:#baf298;--line:#d4ded7}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Segoe UI',Arial,sans-serif}
+.wrap{width:min(1180px,90%);margin:auto}header,footer,.row,nav,.actions,.tags,.filters{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,.row{justify-content:space-between}header{padding:21px 0;border-bottom:1px solid #ffffff30}nav{gap:28px;font-size:14px}
+a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;font-weight:600}button{padding:0;border:0;background:none}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}
+.logo{display:inline-grid;place-items:center;width:42px;height:42px;background:var(--mint);border-radius:12px;color:var(--ink);font-size:19px;letter-spacing:-1px}
+.dark{background:radial-gradient(ellipse at 85% 38%,#1d4944,transparent 55%),#0d2426;color:#f9fbf7}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;padding:12px 19px;background:var(--teal);color:white;font-size:14px;font-weight:650;gap:10px}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}.lime{background:var(--mint);color:var(--ink)}.outline{border:1px solid #71908a;background:transparent}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:5%;padding:76px 0 72px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;letter-spacing:.45px;font-weight:600;font-size:13px;color:var(--mint)}
+.dot{display:inline-block;background:var(--mint);height:9px;width:9px;border-radius:50%;box-shadow:0 0 0 5px #c1fa9620}
+h1,h2,h3,h4,p,figure,dl,dd{margin:0}h1,h2,h3{line-height:1.07;letter-spacing:-.05em}
+h1{font-size:clamp(62px,6.7vw,94px);margin:20px 0 24px;line-height:.96;letter-spacing:-.065em}
+h1 span{color:var(--mint)}h2{font-size:clamp(34px,4vw,54px);margin:12px 0 20px}
+h3{font-size:26px}h4{font-size:17px}p{color:var(--muted)}.dark p{color:#cadbd6}
+.hero h3{font-size:clamp(19px,1.7vw,24px);letter-spacing:-.025em;line-height:1.35}
+.hero p{max-width:540px;margin:16px 0 25px;font-size:17px}.actions{font-size:14px;gap:19px}
+figure{border-radius:20px;padding:26px;background:#0c2427b8;border:1px solid #78a59a5e;min-width:0;box-shadow:0 24px 60px #04111240}
+small,.eyebrow,time{font:12px/1.6 ui-monospace,monospace;letter-spacing:1px;color:var(--teal);text-transform:uppercase}
+.dark small,.dark .eyebrow{color:#a3c5bb}figure svg{width:100%;display:block;margin:18px 0}figure b{font-size:21px}
+figure output{color:var(--mint);font:14px monospace}figure .row{gap:8px}figcaption{font-size:13px;color:#b8d1ca}
+input[type=range]{width:100%;accent-color:var(--mint);margin:16px 0 10px}figure .row:last-child{margin-top:10px;font-size:13px}
+.ribbon{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid #ffffff30;padding:24px 0 32px;gap:20px}
+.ribbon div{display:grid;gap:3px}.ribbon b{font-size:15px}
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+.lead{font-size:18px;max-width:770px}.filters{gap:8px;margin:28px 0}
+.filters button{border-radius:99px;border:1px solid #c5d4ce;padding:8px 17px;font-size:14px;font-weight:500}
+.filters button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+article{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+article[hidden]{display:none}.cover{background:var(--bg);display:block;aspect-ratio:2/1;overflow:hidden;padding:5% 7% 0}
+.cover img{display:block;width:100%;box-shadow:0 8px 30px #162e361c;border-radius:8px;transition:transform .25s}.cover:hover img{transform:translateY(-4px)}
+.copy{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}.copy p{font-size:15px}
+.tags{gap:6px}.tags span{font-size:12px;background:#edf4ef;padding:4px 9px;border-radius:6px;color:#214d44;font-weight:600}
+.copy .actions{margin-top:auto;border-top:1px solid var(--line);padding-top:16px}
+.two{display:grid;grid-template-columns:1fr 1.75fr;gap:7%}.intro p{max-width:370px}
+.timeline{padding-left:24px;border-left:1px solid #b3c8be}.job{position:relative;padding-bottom:35px}.job:last-child{padding:0}
+.job:before{content:'';position:absolute;left:-30px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--teal);outline:5px solid var(--paper)}
+.job h3{margin:9px 0;letter-spacing:-.035em}.job h4{color:var(--teal)}ul{padding-left:19px;margin:12px 0 16px;color:var(--muted)}
+li{margin:7px 0}li::marker{color:var(--teal)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.skills div,.edu{background:white;border:1px solid var(--line);padding:22px;border-radius:13px}
+.skills h4,.edu h4{margin:8px 0}.skills p{font-size:15px}.edu+.edu{margin-top:14px}.edu h3{font-size:23px;margin:8px 0 14px}.edu p+p{margin-top:12px}
+#contact{padding:74px 0;border:0;grid-template-columns:1fr 1.1fr}
+.contactlist{display:grid;gap:15px;margin-top:26px}dt{font-size:12px;color:#a9c7bc;letter-spacing:1px;text-transform:uppercase}dd{overflow-wrap:anywhere}dd a{font-weight:500}
+form{background:#fff;color:var(--ink);padding:28px;border-radius:18px;display:grid;gap:16px;align-self:start}
+form label{display:grid;gap:5px;font-weight:600;font-size:14px;min-width:0}form input,form textarea,select{background:#f6f8f7;color:var(--ink);border:1px solid #c6d6d1;border-radius:8px;width:100%;line-height:1.45;font-family:inherit;font-size:15px;padding:12px;min-width:0}
+textarea{resize:vertical}form .grid{gap:12px}.dark form p{color:var(--muted);font-size:13px}form output{font-size:14px;color:#185e50;overflow-wrap:anywhere}form output:empty{display:none}
+footer{border-top:1px solid #ffffff30;padding:24px 0;font-size:14px}footer a{color:var(--mint)}
+:focus-visible{outline:3px solid #da8f32;outline-offset:4px}
+@media(max-width:880px){.hero,.two,#contact{grid-template-columns:1fr;gap:32px}.hero{padding:52px 0}.hero p,.intro p{max-width:none}.skills{grid-template-columns:1fr 1fr}.ribbon b{font-size:14px}.grid{grid-template-columns:1fr}.copy{padding:20px}nav{gap:16px}.hero h1{font-size:clamp(54px,12vw,82px)}section,#contact{padding:48px 0}}
+@media(max-width:600px){nav{order:3;width:100%;justify-content:space-between;font-size:13px;gap:4px}.hero{padding:38px 0}.ribbon,.skills{grid-template-columns:1fr;gap:14px}.hero .actions{gap:12px}.hero p{font-size:16px}figure,form{padding:17px}.actions{gap:14px}.filters button{padding:7px 11px}.btn{padding:11px 14px}.hero .badge{font-size:12px}figure output{font-size:12px}.grid{gap:16px}h3{font-size:23px}form .grid{grid-template-columns:1fr}.dark .eyebrow{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{body,.dark,.dark p,.dark small,.dark .eyebrow,dt{color:black;background:white}figure,header,.actions,.filters,form,.cover,footer{display:none}.two,.hero,#contact{display:block;padding:10px 0}.job,article,.edu{break-inside:avoid}section{padding:15px 0}h1,h1 span,.badge{color:black;font-size:28px}h2{font-size:24px}.copy{padding:12px}}
 </style>
-<div class="wrap">
-<header><a class="logo" href="#" aria-label="Home">MS</a><nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="https://github.com/salmankm9202">GitHub</a></nav></header>
-<main><div class="hero">
-<div><small>Automotive software engineer</small>
-<h1>Muhammad<br><span>Salman.</span></h1>
-<p>I build C# APIs and Python tools to test vehicle software, compare simulation runs and investigate unexpected data.</p>
-<a class="cta" href="#projects">Explore projects ↓</a><a href="https://github.com/salmankm9202">GitHub profile</a></div>
-<figure>
-<div class="line"><small>01 / DriveSpec</small><small>Synthetic drive</small></div>
-<div class="line" style="margin-top:12px"><b>Speed tracking</b><output id="time"></output></div>
-<svg viewBox="0 0 470 223" role="img" aria-label="Target and measured speed over sixty seconds. Use the slider to inspect the error.">
+<div class="dark" id="top"><div class="wrap">
+<header><a class="logo" href="#top" aria-label="Muhammad Salman home">MS</a>
+<nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+<a class="btn outline" href="#contact">Contact me</a></header>
+<main class="hero"><div><div class="badge"><span class="dot"></span>Open to work · Germany, Austria &amp; Switzerland</div>
+<h1>Muhammad<br><span>Salman</span></h1>
+<h3>Automotive software &amp; full-stack engineer</h3>
+<p>I build tools that help engineers test vehicle software and understand simulation data. At TU Chemnitz, I connected a Unity driving simulator to C# APIs, Python experiments and SQL databases.</p>
+<div class="actions"><a class="btn lime" href="#work">Explore six projects ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/">LinkedIn</a><a href="https://github.com/salmankm9202">GitHub</a></div>
+</div>
+<figure><div class="row"><small>DriveSpec / Synthetic data</small><output id="time"></output></div>
+<div class="row" style="margin-top:14px"><b>Speed tracking</b><small>km/h</small></div>
+<svg viewBox="0 0 470 223" role="img" aria-label="Target and measured speed over sixty seconds">
 <g stroke="#ffffff22" id="grid"></g>
 <path id="ideal" fill="none" stroke="#b8cac9" stroke-width="2" stroke-dasharray="5 5"/>
 <path id="actual" fill="none" stroke="#bcf394" stroke-width="3" stroke-linejoin="round"/>
 <path id="cursor" stroke="#edb481" stroke-dasharray="4 3"/><circle id="point" r="5" stroke="#113b33" stroke-width="2" fill="#ffbc7b"/>
 </svg>
-<div class="line"><figcaption>┄ Target &nbsp; <span style="color:#bcf394">━ Measured</span></figcaption><output id="delta"></output></div>
+<div class="row"><figcaption>┄ Target &nbsp; <span style="color:#bcf394">━ Measured</span></figcaption><output id="delta"></output></div>
 <input aria-label="Inspect drive time" type="range" min="0" max="600" value="150">
-<figcaption>Move the slider to inspect the speed error.</figcaption>
-</figure></div>
-<section id="projects"><small>Selected work / 06</small><h2>Engineering projects</h2>
-<p>Explore the code and sample results. All demonstrations use synthetic data.</p>
-<div class="tools" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Backend</button></div>
+<div class="row"><figcaption>Drag to inspect the error.</figcaption><a href="DriveSpec.html">Open demo →</a></div>
+</figure></main>
+<div class="ribbon"><div><small>Location</small><b>Hannover, Germany · Open to relocation</b></div>
+<div><small>Availability</small><b>Immediately · Full-time · DACH region</b></div>
+<div><small>Qualification</small><b>M.Sc. Automotive Software Engineering</b></div></div>
+</div></div>
+<div class="wrap">
+<section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Engineering projects</h2>
+<p class="lead">Explore six interactive tools using synthetic data. BrakeTrace processes your own CSV files in the browser. The other demos use precomputed reports, with local APIs available in the source repositories.</p>
+<div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">React</button><button aria-pressed="false">Angular</button></div>
 <div id="cards" class="grid"></div>
 </section>
-<section class="about" id="experience">
-<div><small>Background</small><h2>Experience<br>&amp; education</h2><p>Based in Hannover, Germany.<br>Open to relocation across Germany.</p></div>
-<div>
-<div class="entry"><b>TU Chemnitz · Research assistant</b><p>Connected Unity simulation telemetry to a .NET Core API and SQL databases. Integrated steering wheel input and exchanged lap data with Python experiments.</p></div>
-<div class="entry"><b>IAV GmbH · Automotive software intern</b><p>Built a keyword-based testing tool in C# and a Python prototype for extracting and analyzing Codebeamer data.</p></div>
-<div class="entry"><b>BankIslami Pakistan · Software developer</b><p>Developed ERP reporting features and financial reports using .NET and SQL.</p></div>
-<div class="entry"><b>Softronic Systems · Software engineer</b><p>Developed web applications for hospitality and e-commerce using C#, SQL Server and JavaScript frameworks.</p></div>
-<div class="entry"><b>TU Chemnitz · M.Sc. Automotive Software Engineering</b><p>My thesis focuses on cloud-based AI for imbalanced datasets in air-quality prediction.</p></div>
-<div class="entry"><b>Virtual University of Pakistan · B.Sc. Software Engineering</b></div>
-</div></section></main>
-<footer><span>Muhammad Salman · Software engineering</span><a href="https://github.com/salmankm9202">View GitHub</a><a href="#">Back to top ↑</a></footer></div>
-<dialog><button>Close ×</button><img alt=""></dialog>
+<section id="experience" class="two">
+<div class="intro"><div class="eyebrow">02 &nbsp; / &nbsp; Experience</div><h2>Professional experience</h2><p>My work spans research software, automotive testing and financial reporting. Across these roles, I’ve built interfaces that turn raw system data into information people can act on.</p></div>
+<div class="timeline">
+<div class="job"><time>Nov 2023 — Nov 2026</time><h3>TU Chemnitz</h3><h4>Research software developer · Student assistant</h4>
+<ul><li>Co-developed the AI Driver demonstrator in a three-person team for the BMBF-funded KMI research project, studying how data quality affects AI training and genetic optimization.</li>
+<li>Integrated Logitech G923 steering and pedal input into Unity. Captured steering, acceleration, braking, position and lap timing for later analysis.</li>
+<li>Developed a .NET Core REST API to exchange simulation data with Python workflows and relational databases. Tracked individual laps and generations during parallel simulation runs.</li>
+<li>Built a Supabase dashboard on GitHub Pages to compare factory-layout optimization results. Documented the workflow for collaborators.</li></ul>
+<div class="tags"><span>Unity</span><span>C#</span><span>Python</span><span>MySQL</span><span>PostgreSQL</span><span>REST APIs</span></div></div>
+<div class="job"><time>May 2024 — Oct 2024</time><h3>IAV GmbH</h3><h4>Software development intern · Gifhorn, Germany</h4>
+<ul><li>Implemented and tested C# features for an internal automotive engineering tool that supports keyword-based test workflows.</li><li>Built a Python prototype to retrieve engineering records through Codebeamer APIs and organize them for analysis.</li><li>Worked on desktop interface features using WPF and DevExpress, including runtime theme switching.</li></ul>
+<div class="tags"><span>C# / .NET</span><span>WPF</span><span>Python</span><span>Codebeamer</span><span>Test automation</span></div></div>
+<div class="job"><time>Feb 2021 — Feb 2022</time><h3>BankIslami Pakistan Ltd.</h3><h4>Software developer · ERP and financial reporting</h4>
+<ul><li>Developed and maintained C#/.NET modules for ERP reporting. Used SQL queries to prepare financial records for reports and dashboards.</li><li>Designed financial reports with Crystal Reports and RDLC, translating reporting requirements into reusable views.</li><li>Contributed to requirements documentation, unit testing and version-controlled development with GitLab.</li></ul>
+<div class="tags"><span>.NET Core</span><span>SQL</span><span>Crystal Reports</span><span>RDLC</span><span>GitLab</span></div></div>
+</div></section>
+<section id="skills"><div class="eyebrow">03 &nbsp; / &nbsp; Technical profile</div><h2>Skills and tools</h2>
+<div class="skills">
+<div><small>01 / Backend</small><h4>APIs and applications</h4><p>C#, .NET Core, ASP.NET Core, Python, FastAPI, REST, JSON, object-oriented design and API integration.</p></div>
+<div><small>02 / Frontend</small><h4>Web and desktop</h4><p>React, Angular, TypeScript, JavaScript, HTML, CSS, WPF, MVVM and DevExpress.</p></div>
+<div><small>03 / Automotive</small><h4>Testing and simulation</h4><p>Unity, C++, telemetry, keyword-based testing and Codebeamer. Familiar with CAN, LIN, AUTOSAR and HIL/SIL concepts.</p></div>
+<div><small>04 / Data</small><h4>Storage and reporting</h4><p>SQL Server, PostgreSQL, MySQL, SQLite, Supabase, SQL queries, ERP reporting and data validation.</p></div>
+<div><small>05 / Machine learning</small><h4>Model evaluation</h4><p>pandas, NumPy, scikit-learn, PyTorch, CUDA, imbalanced classification, resampling and performance metrics.</p></div>
+<div><small>06 / Delivery</small><h4>Development workflow</h4><p>Git, GitHub, GitLab, unit and integration testing, CI/CD, Swagger, Postman, Visual Studio and VS Code.</p></div>
+</div></section>
+<section id="education" class="two"><div class="intro"><div class="eyebrow">04 &nbsp; / &nbsp; Education</div><h2>Academic background</h2><p>My master’s research focused on identifying rare air-quality events that a model can miss even when its overall accuracy is high.</p></div>
+<div><div class="edu"><time>Oct 2022 — Aug 2026</time><h3>M.Sc. Automotive Software Engineering</h3><b>Technische Universität Chemnitz · Germany</b>
+<h4>Master’s thesis</h4><p>Cloud-Based AI Solutions for Handling Imbalanced Datasets in Air Quality Prediction</p>
+<p>I compared baseline models with resampling strategies such as SMOTE and ADASYN. I used precision, recall, F1 and ROC-AUC to assess how the models handled rare events.</p>
+<p><a href="AirShiftML.html" style="color:#006d5f">Explore a separate synthetic example →</a></p></div>
+<div class="edu"><time>2014 — 2018</time><h3>B.Sc. Software Engineering</h3><b>Virtual University of Pakistan</b></div>
+<div class="edu"><h4>Languages and mobility</h4><p>English C1 · German A2 speaking, B1 comprehension, actively improving · Class B driving licence.</p></div></div>
+</section></div>
+<div class="dark"><section class="wrap two" id="contact"><div><div class="badge"><span class="dot"></span>Open to full-time opportunities</div><h2>Let’s talk about your team.</h2>
+<p>I’m interested in software engineering, automotive testing, simulation, backend and data roles across Germany, Austria and Switzerland. I can start immediately and am willing to relocate.</p>
+<dl class="contactlist"><div><dt>Email</dt><dd><a id="email" href="mailto:salmank4818@gmail.com">salmank4818@gmail.com</a></dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+4915732366672">+49 1573 2366672</a></dd></div>
+<div><dt>Current address</dt><dd>Chicago Lane 7b<br>30539 Hannover, Germany</dd></div>
+<div><dt>Professional profiles</dt><dd><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/">LinkedIn · Muhammad Salman</a><br><a href="https://github.com/salmankm9202">GitHub · salmankm9202</a></dd></div></dl>
+</div>
+<form id="contactForm"><h3>Get in touch</h3>
+<div class="grid"><label>Your name<input name="sender" autocomplete="name" required maxlength="70" placeholder="Full name"></label>
+<label>Company<input name="company" autocomplete="organization" maxlength="80" placeholder="Optional"></label></div>
+<label>Work email<input name="reply" autocomplete="email" type="email" placeholder="you@company.com" required maxlength="120"></label>
+<label>What would you like to discuss?<select name="topic"><option>Software engineering role</option><option>Automotive testing and simulation</option><option>Data and machine learning</option><option>Interview invitation</option><option>Other enquiry</option></select></label>
+<label>Message<textarea name="message" rows="5" placeholder="Tell me about the role, location and next steps…" required maxlength="1400"></textarea></label>
+<div class="actions"><button class="btn" type="submit">Open email draft →</button><button type="button" id="copy">Copy message</button></div>
+<p>Opens your email app for review. Send the message there, or copy it into your preferred email service.</p><output id="status" role="status"></output></form></section>
+<footer class="wrap"><span>Muhammad Salman · Hannover, Germany</span><button onclick="window.print()">Print profile</button><a href="#top">Back to top ↑</a></footer></div>
 <script>
+
 const $=s=>document.querySelector(s)
 const data=[[34.0, 34.0], [34.36, 34.51], [34.74, 35.03], [35.12, 35.54], [35.51, 36.05], [35.91, 36.54], [36.31, 37.01], [36.72, 37.45], [37.13, 37.88], [37.54, 38.27], [37.96, 38.64], [38.38, 38.99], [38.81, 39.31], [39.23, 39.62], [39.65, 39.91], [40.08, 40.18], [40.5, 40.46], [40.92, 40.73], [41.34, 41.01], [41.76, 41.3], [42.17, 41.6], [42.58, 41.93], [42.99, 42.27], [43.39, 42.64], [43.78, 43.03], [44.17, 43.45], [44.55, 43.89], [44.92, 44.35], [45.29, 44.82], [45.65, 45.3], [46.01, 45.8], [46.35, 46.29], [46.69, 46.77], [47.01, 47.25], [47.33, 47.7], [47.64, 48.13], [47.94, 48.54], [48.23, 48.91], [48.51, 49.24], [48.79, 49.53], [49.05, 49.79], [49.3, 50.01], [49.54, 50.18], [49.78, 50.33], [50.0, 50.44], [50.22, 50.52], [50.42, 50.59], [50.62, 50.64], [50.8, 50.67], [50.98, 50.71], [51.15, 50.74], [51.31, 50.79], [51.47, 50.85], [51.61, 50.92], [51.75, 51.02], [51.89, 51.14], [52.01, 51.28], [52.13, 51.44], [52.24, 51.63], [52.35, 51.83], [52.46, 52.05], [52.55, 52.29], [52.65, 52.52], [52.74, 52.76], [52.83, 53.0], [52.91, 53.23], [53.0, 53.44], [53.08, 53.63], [53.16, 53.8], [53.24, 53.95], [53.32, 54.06], [53.4, 54.15], [53.48, 54.2], [53.56, 54.23], [53.65, 54.24], [53.73, 54.22], [53.82, 54.19], [53.92, 54.14], [54.01, 54.09], [54.11, 54.05], [54.22, 54.01], [54.33, 53.98], [54.45, 53.97], [54.58, 53.99], [54.71, 54.04], [54.84, 54.12], [54.99, 54.24], [55.14, 54.4], [55.3, 54.59], [55.47, 54.82], [55.65, 55.09], [55.84, 55.38], [56.03, 55.71], [56.24, 56.05], [56.45, 56.41], [56.68, 56.79], [56.91, 57.17], [57.16, 57.54], [57.41, 57.92], [57.68, 58.28], [57.95, 58.62], [58.23, 58.95], [58.53, 59.26], [58.83, 59.55], [59.15, 59.82], [59.47, 60.07], [59.81, 60.3], [60.15, 60.51], [60.51, 60.72], [60.87, 60.92], [61.24, 61.11], [61.62, 61.32], [62.01, 61.53], [62.4, 61.75], [62.81, 61.99], [63.22, 62.24], [63.63, 62.52], [64.05, 62.82], [64.48, 63.15], [64.92, 63.49], [65.35, 63.85], [65.8, 64.22], [66.24, 64.6], [66.69, 64.98], [67.14, 65.36], [67.59, 65.72], [68.05, 66.07], [68.5, 66.39], [68.95, 66.67], [69.4, 66.92], [69.85, 67.12], [70.3, 67.28], [70.75, 67.39], [71.19, 67.44], [71.62, 67.45], [72.05, 67.41], [72.48, 67.33], [72.89, 67.21], [73.3, 67.06], [73.7, 66.9], [74.1, 66.72], [74.48, 66.54], [74.85, 66.38], [75.21, 66.24], [75.56, 66.13], [75.89, 66.06], [76.21, 66.05], [76.52, 66.09], [76.81, 66.2], [77.09, 66.37], [77.35, 66.61], [77.59, 66.92], [77.82, 67.29], [78.03, 67.73], [78.22, 68.22], [78.39, 68.75], [78.54, 69.33], [78.67, 69.93], [78.78, 70.54], [78.87, 71.16], [78.93, 71.77], [78.98, 72.36], [79.0, 72.92], [79.0, 73.44], [78.98, 73.91], [78.94, 74.32], [78.87, 74.68], [78.78, 74.97], [78.66, 75.2], [78.52, 75.36], [78.36, 75.45], [78.17, 75.49], [77.96, 75.46], [77.73, 75.38], [77.47, 75.26], [77.19, 75.09], [76.88, 74.89], [76.55, 74.66], [76.2, 74.41], [75.82, 74.14], [75.43, 73.86], [75.01, 73.56], [74.56, 73.26], [74.1, 72.94], [73.62, 72.62], [73.11, 72.29], [72.59, 71.95], [72.04, 71.59], [71.48, 71.22], [70.89, 70.82], [70.29, 70.39], [69.67, 69.94], [69.04, 69.45], [68.39, 68.91], [67.72, 68.34], [67.04, 67.73], [66.34, 67.06], [65.64, 66.36], [64.92, 65.61], [64.19, 64.82], [63.44, 63.99], [62.69, 63.13], [61.93, 62.25], [61.16, 61.34], [60.39, 60.42], [59.61, 59.49], [58.82, 58.56], [58.03, 57.63], [57.24, 56.72], [56.44, 55.83], [55.64, 54.96], [54.85, 54.11], [54.05, 53.3], [53.25, 52.51], [52.46, 51.76], [51.67, 51.04], [50.88, 50.35], [50.1, 49.69], [49.32, 49.04], [48.56, 48.42], [47.79, 47.81], [47.04, 47.2], [46.3, 46.6], [45.57, 46.0], [44.85, 45.39], [44.14, 44.78], [43.44, 44.14], [42.76, 43.5], [42.09, 42.84], [41.44, 42.16], [40.8, 41.47], [40.17, 40.77], [39.57, 40.07], [38.98, 39.36], [38.41, 38.65], [37.86, 37.95], [37.33, 37.27], [36.82, 36.61], [36.32, 35.98], [35.85, 35.38], [35.4, 34.82], [34.97, 34.31], [34.56, 33.84], [34.17, 33.43], [33.81, 33.06], [33.46, 32.75], [33.14, 32.49], [32.85, 32.27], [32.57, 32.11], [32.32, 31.98], [32.08, 31.89], [31.88, 31.83], [31.69, 31.79], [31.53, 31.77], [31.38, 31.77], [31.27, 31.77], [31.17, 31.77], [31.09, 31.77], [31.04, 31.77], [31.01, 31.75], [30.99, 31.73], [31.0, 31.7], [31.03, 31.66], [31.08, 31.62], [31.15, 31.57], [31.23, 31.54], [31.34, 31.58], [31.46, 31.99], [31.6, 33.3], [31.76, 35.36], [31.93, 36.51], [32.12, 35.48], [32.32, 33.53], [32.54, 32.37], [32.77, 32.13], [33.02, 32.28], [33.28, 32.55], [33.55, 32.86], [33.83, 33.22], [34.12, 33.61], [34.42, 34.03], [34.73, 34.47], [35.05, 34.94], [35.38, 35.41], [35.71, 35.89], [36.05, 36.37], [36.39, 36.85], [36.74, 37.31], [37.1, 37.75], [37.45, 38.17], [37.81, 38.56], [38.18, 38.92], [38.54, 39.26], [38.9, 39.57], [39.27, 39.85], [39.63, 40.11], [40.0, 40.35], [40.36, 40.57], [40.72, 40.78], [41.07, 40.99], [41.43, 41.2], [41.77, 41.41], [42.12, 41.63], [42.46, 41.87], [42.79, 42.12], [43.12, 42.4], [43.45, 42.7], [43.76, 43.02], [44.07, 43.37], [44.38, 43.73], [44.67, 44.12], [44.96, 44.52], [45.24, 44.93], [45.51, 45.34], [45.78, 45.75], [46.03, 46.16], [46.28, 46.55], [46.52, 46.92], [46.75, 47.27], [46.97, 47.59], [47.18, 47.87], [47.39, 48.12], [47.58, 48.33], [47.77, 48.51], [47.95, 48.64], [48.12, 48.74], [48.28, 48.81], [48.44, 48.85], [48.59, 48.86], [48.73, 48.86], [48.86, 48.84], [48.98, 48.82], [49.1, 48.79], [49.22, 48.78], [49.32, 48.77], [49.43, 48.78], [49.52, 48.82], [49.61, 48.87], [49.7, 48.95], [49.79, 49.06], [49.87, 49.19], [49.95, 49.35], [50.02, 49.53], [50.09, 49.73], [50.17, 49.93], [50.24, 50.15], [50.31, 50.37], [50.38, 50.59], [50.45, 50.8], [50.52, 51.0], [50.6, 51.18], [50.67, 51.34], [50.75, 51.48], [50.83, 51.59], [50.92, 51.68], [51.01, 51.74], [51.1, 51.77], [51.2, 51.79], [51.31, 51.79], [51.42, 51.78], [51.54, 51.77], [51.67, 51.76], [51.8, 51.75], [51.94, 51.76], [52.09, 51.79], [52.24, 51.84], [52.41, 51.93], [52.59, 52.06], [52.77, 52.22], [52.97, 52.43], [53.17, 52.69], [53.39, 52.99], [53.61, 53.34], [53.85, 53.73], [54.1, 54.16], [54.36, 54.62], [54.63, 55.12], [54.91, 55.65], [55.2, 56.2], [55.51, 56.76], [55.82, 57.34], [56.15, 57.92], [56.49, 58.5], [56.83, 59.09], [57.19, 59.67], [57.56, 60.24], [57.95, 60.8], [58.34, 61.36], [58.74, 61.92], [59.15, 62.47], [59.57, 63.02], [60.0, 63.57], [60.44, 64.13], [60.89, 64.69], [61.34, 65.27], [61.8, 65.87], [62.27, 66.48], [62.75, 67.12], [63.23, 67.78], [63.72, 68.46], [64.21, 69.16], [64.71, 69.89], [65.21, 70.63], [65.72, 71.38], [66.22, 72.14], [66.73, 72.91], [67.24, 73.66], [67.75, 74.41], [68.26, 75.14], [68.77, 75.84], [69.27, 76.51], [69.78, 77.13], [70.28, 77.71], [70.77, 78.24], [71.26, 78.71], [71.75, 79.12], [72.23, 79.47], [72.7, 79.77], [73.16, 80.0], [73.62, 80.18], [74.06, 80.31], [74.5, 80.39], [74.92, 80.43], [75.33, 80.44], [75.73, 80.42], [76.12, 80.39], [76.49, 80.34], [76.85, 80.29], [77.19, 80.25], [77.52, 80.22], [77.83, 80.2], [78.12, 80.2], [78.39, 80.22], [78.65, 80.26], [78.88, 80.32], [79.1, 80.41], [79.29, 80.51], [79.47, 80.62], [79.62, 80.74], [79.75, 80.86], [79.86, 80.98], [79.95, 81.08], [80.01, 81.17], [80.05, 81.24], [80.07, 81.27], [80.06, 81.27], [80.03, 81.22], [79.98, 81.14], [79.9, 81.0], [79.8, 80.82], [79.67, 80.6], [79.52, 80.32], [79.34, 80.01], [79.14, 79.65], [78.91, 79.26], [78.66, 78.85], [78.39, 78.4], [78.09, 77.94], [77.76, 77.47], [77.42, 76.99], [77.05, 76.5], [76.65, 76.02], [76.24, 75.54], [75.8, 75.08], [75.34, 74.62], [74.86, 74.16], [74.36, 73.72], [73.84, 73.28], [73.3, 72.85], [72.74, 72.42], [72.16, 71.98], [71.56, 71.53], [70.94, 71.06], [70.31, 70.57], [69.66, 70.06], [69.0, 69.51], [68.32, 68.94], [67.63, 68.32], [66.93, 67.66], [66.22, 66.97], [65.49, 66.23], [64.75, 65.45], [64.01, 64.63], [63.25, 63.78], [62.49, 62.91], [61.72, 62.0], [60.95, 61.09], [60.17, 60.16], [59.38, 59.23], [58.6, 58.3], [57.81, 57.38], [57.02, 56.47], [56.23, 55.59], [55.44, 54.74], [54.65, 53.91], [53.87, 53.12], [53.09, 52.36], [52.31, 51.63], [51.54, 50.94], [50.77, 50.27], [50.01, 49.63], [49.26, 49.02], [48.52, 48.42], [47.79, 47.84], [47.07, 47.27], [46.36, 46.7], [45.66, 46.13], [44.97, 45.55], [44.3, 44.96], [43.64, 44.36], [43.0, 43.75], [42.37, 43.12], [41.76, 42.48], [41.17, 41.82], [40.59, 41.16], [40.03, 40.49], [39.48, 39.83], [38.96, 39.16], [38.46, 38.51], [37.97, 37.88], [37.51, 37.26], [37.06, 36.68], [36.64, 36.14], [36.23, 35.63], [35.85, 35.17], [35.49, 34.76], [35.15, 34.4], [34.83, 34.09], [34.53, 33.83], [34.25, 33.62], [34.0, 33.45], [33.76, 33.33], [33.55, 33.25], [33.36, 33.2], [33.19, 33.18], [33.04, 33.18], [32.92, 33.2], [32.81, 33.22], [32.72, 33.25], [32.66, 33.28], [32.61, 33.31], [32.58, 33.32], [32.58, 33.33], [32.59, 33.32], [32.62, 33.3], [32.66, 33.28], [32.73, 33.24], [32.81, 33.2], [32.91, 33.17], [33.02, 33.14], [33.15, 33.11], [33.29, 33.11], [33.45, 33.13], [33.62, 33.17], [33.8, 33.24], [34.0, 33.35], [34.21, 33.5], [34.43, 33.68], [34.66, 33.91], [34.89, 34.17], [35.14, 34.47], [35.4, 34.81], [35.66, 35.18], [35.93, 35.57], [36.21, 35.99], [36.49, 36.42], [36.78, 36.85], [37.07, 37.29], [37.36, 37.73], [37.66, 38.15], [37.96, 38.55], [38.26, 38.93], [38.57, 39.29], [38.87, 39.62], [39.17, 39.92], [39.48, 40.19], [39.78, 40.43], [40.08, 40.64], [40.38, 40.82], [40.67, 40.99], [40.96, 41.14], [41.25, 41.28], [41.53, 41.41], [41.81, 41.54], [42.08, 41.68], [42.35, 41.83], [42.61, 42.0], [42.87, 42.18], [43.11, 42.38], [43.36, 42.61], [43.59, 42.86], [43.82, 43.13], [44.04, 43.42], [44.26, 43.73], [44.46, 44.05], [44.66, 44.38], [44.85, 44.72], [45.03, 45.05], [45.21, 45.37], [45.37, 45.68], [45.53, 45.97]]
 const x=i=>32+420*i/600,y=v=>195-v*1.84
@@ -85,29 +160,41 @@ $('input').oninput=()=>{
  $('#delta').textContent='Δ '+(b-a).toFixed(2)+' km/h'
 }
 $('input').oninput()
+
 const projects=[
-['DriveSpec','Speed tracking validation','Detect sustained deviations between commanded and measured vehicle speeds. The sample exposes two failures while ignoring a short excursion.','C# · ASP.NET Core · Python · SQLite','Automotive Backend','#dce8fc'],
-['CanScopeLab','CAN timing diagnostics','Compare frame gaps for eight CAN identifiers and flag messages that arrived after the configured deadline.','C# · Python · CAN · SQLite','Automotive Backend','#d9efe8'],
-['LapDeltaLab','Lap telemetry comparison','Compare laps sampled at different rates. Interpolated sector times reveal where a simulated driver lost 719 milliseconds.','Python · ASP.NET Core · SQLite','Automotive Backend','#d8ebe3'],
-['AirShiftML','Air-quality spike prediction','Explore how class weighting and decision thresholds affect the detection of rare high-pollution events on a chronological holdout.','scikit-learn · Python · C#','Data & ML Backend','#f5e3d8'],
-['LedgerMatchLab','Financial reconciliation','Match bank and ledger entries by reference and currency. Inspect duplicates, missing records and amount differences in integer cents.','C# · Python · SQLite','Data & ML Backend','#e8e3f8'],
-['BrakeTrace','Braking event explorer','Try the interactive browser demo. Adjust a deceleration threshold, jump between braking events and export the results as CSV.','JavaScript · Canvas · CSV','Automotive','#102e2d']]
-const dialog=$('dialog')
-dialog.querySelector('button').onclick=()=>dialog.close()
-projects.forEach(([id,title,desc,stack,filters,tint],i)=>{
+['DriveSpec','Speed tracking validation','Compare commanded and measured speed, switch to absolute error and jump directly to each sustained failure. Try three tolerances to see how the verdict changes.','Angular|TypeScript|ASP.NET Core|Python|SQLite','Automotive','#d7e6f2'],
+['CanScopeLab','CAN bus timing diagnostics','Inspect 867 synthetic frames across eight CAN identifiers. Locate late messages, check payload sizes and compare deadline settings between reports.','React|C#|Python|SQLite','Automotive','#d4ede3'],
+['LapDeltaLab','Lap telemetry comparison','Compare simulated laps recorded at different sample rates. Inspect interpolated sector splits to see where the candidate lost 719 milliseconds.','React|ASP.NET Core|Python|SQLite','Automotive','#dbe9dd'],
+['AirShiftML','Predicting rare pollution spikes','Compare two logistic regression models on a chronological holdout. Adjust the penalty for missing a spike to see how the model trade-off changes.','React|scikit-learn|Python|C#','Data & ML','#f4e3d5'],
+['LedgerMatchLab','Bank and ledger reconciliation','Match transactions by reference and currency. Filter exceptions, mark duplicate or missing entries for review and export your findings.','Angular|TypeScript|C#|Python|SQLite','Data & ML','#e6e3fa'],
+['BrakeTrace','Braking event analysis','Analyze a speed log locally, tune minimum braking duration and compare two drives across four deceleration thresholds. Your CSV stays in the browser.','React|JavaScript|SVG|CSV','Automotive','#cfebe6']]
+for(const [id,title,detail,stack,category,tint] of projects){
  const node=document.createElement('article')
- node.dataset.filters=filters
- const isLive=id==='BrakeTrace'
- node.innerHTML='<button class="shot" style="--tint:'+tint+'" aria-label="Preview '+id+'"><img loading="lazy" src="'+id+'.png" alt="'+title+' dashboard"></button><div class="copy"><div class="tag">0'+(i+1)+' / '+id+'</div><h3>'+title+'</h3><p>'+desc+'</p><div class="stack">'+stack+'</div><div class="line"><a href="https://github.com/salmankm9202/'+id+'">Source code</a>'+(isLive?'<a href="https://salmankm9202.github.io/BrakeTrace/">Live demo</a>':'<button>View dashboard</button>')+'</div></div>'
- node.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
-   dialog.querySelector('img').src=id+'.png'
-   dialog.querySelector('img').alt=title+' dashboard'
-   dialog.showModal()
- })
+ node.dataset.group=category+' '+stack
+ node.innerHTML='<a class="cover" style="--bg:'+tint+'" href="'+id+'.html"><img loading="lazy" src="'+id+'.png" alt="Open '+id+' demo"></a><div class="copy"><small>'+id+' / '+category+'</small><h3>'+title+'</h3><p>'+detail+'</p><div class="tags">'+stack.split('|').map(s=>'<span>'+s+'</span>').join('')+'</div><div class="actions"><a class="btn" href="'+id+'.html">Try demo →</a><a href="https://github.com/salmankm9202/'+id+'">Source code</a></div></div>'
  $('#cards').append(node)
+}
+document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b===btn))
+ document.querySelectorAll('article').forEach(a=>a.hidden=btn.textContent!=='All projects'&&!a.dataset.group.includes(btn.textContent))
 })
-document.querySelectorAll('.tools button').forEach(btn=>btn.onclick=()=>{
- document.querySelectorAll('.tools button').forEach(b=>b.setAttribute('aria-pressed',b===btn))
- document.querySelectorAll('article').forEach(a=>a.hidden=btn.textContent!=='All'&&!a.dataset.filters.includes(btn.textContent))
-})
+const form=$('#contactForm')
+function message(){
+ const data=new FormData(form)
+ const body=[data.get('message').trim(),'',data.get('sender').trim(),data.get('company').trim(),data.get('reply')].filter((s,i)=>s||i===1).join('\n')
+ return {body,subject:data.get('topic')}
+}
+form.onsubmit=e=>{
+ e.preventDefault()
+ const {subject,body}=message()
+ $('#status').textContent='If your email app did not open, use Copy message and email me directly.'
+ location.href=$('#email').href+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
+}
+$('#copy').onclick=async()=>{
+ if(!form.reportValidity())return
+ const {subject,body}=message()
+ const text='To: '+$('#email').textContent+'\nSubject: '+subject+'\n\n'+body
+ try{await navigator.clipboard.writeText(text);$('#status').textContent='Copied. Paste into your email app to send.'}
+ catch{$('#status').textContent=text;$('#status').style.whiteSpace='pre-wrap'}
+}
 </script></html>
