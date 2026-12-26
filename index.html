@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="ms.svg" type="image/svg+xml"><link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
 <title>Muhammad Salman | Automotive Software &amp; Full-Stack Engineer</title>
-<meta name="description" content="Hannover-based software engineer with an M.Sc. from TU Chemnitz. Explore eight interactive projects in automotive testing, .NET, Python, React, Angular and machine learning.">
+<meta name="description" content="Hannover-based software engineer with an M.Sc. from TU Chemnitz. Explore twelve interactive projects in automotive testing, .NET, Python, React, Angular and machine learning.">
 <meta name="theme-color" content="#f7f9ff">
 <style>
 :root{--ink:#102729;--paper:#f6f7f2;--muted:#506463;--teal:#006d5f;--mint:#baf298;--line:#d4ded7}
@@ -150,7 +150,7 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 </style>
 <div class="dark" id="top"><div class="wrap">
 <header><a class="logo" href="#top" aria-label="Muhammad Salman home">MS</a>
-<nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+<nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#thesis">Thesis</a><a href="resume.html">Résumé</a></nav>
 <a class="btn outline" href="#contact">Contact me</a></header>
 <main class="hero"><div><div class="badge"><span class="dot"></span>Open to work · Germany, Austria &amp; Switzerland</div>
 <h1>Muhammad<br><span>Salman.</span></h1>
@@ -179,8 +179,8 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 </div></div>
 <div class="wrap">
 <section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Project showcase</h2>
-<p class="lead">Eight interactive demos, from fleet monitoring to air-quality prediction. Each project includes source code and synthetic data.</p>
-<div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button><button aria-pressed="false">React</button><button aria-pressed="false">Angular</button></div>
+<p class="lead">Twelve interactive demos, from fleet monitoring to air-quality prediction. Each project includes source code and synthetic data.</p>
+<input type="search" id="projectSearch" placeholder="Search by project, skill or tool" aria-label="Search projects"><span id="counter" role="status"></span><div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button></div>
 <div id="cards" class="grid"></div>
 <div id="lab"><div><div class="eyebrow">Interactive example · DriveSpec</div>
 <h2>When does a speed mismatch matter?</h2>
@@ -198,6 +198,14 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 <div class="row"><figcaption>Drag to inspect the error.</figcaption><a href="DriveSpec.html">Open demo →</a></div>
 </figure></div>
 </section>
+<section id="thesis" class="two"><div class="intro"><div class="eyebrow">Master’s thesis · TU Chemnitz</div><h2>Detecting rare pollution events</h2><p>High pollution readings were rare in the historical data. Could a model catch more of them without raising too many false alarms?</p><p>I connected SmartCityCloud to the university’s compute server through a REST API. I compared a Random Forest baseline with two methods that generate extra examples of rare events during training.</p><a class="btn" href="resume.html">View résumé →</a></div>
+<div class="study"><strong>42 → 17</strong><p>Missed events on the test set after applying SMOTE</p>
+<table><thead><tr><th>Training</th><th>Recall</th><th>Precision</th><th>F1</th></tr></thead><tbody>
+<tr><th>Baseline</th><td>81.25%</td><td>84.65%</td><td>82.92%</td></tr>
+<tr style="color:#68e8c4"><th>SMOTE</th><td>92.41%</td><td>70.17%</td><td>79.77%</td></tr>
+<tr><th>ADASYN</th><td>92.41%</td><td>67.65%</td><td>78.11%</td></tr></tbody></table>
+<p>SMOTE caught 25 additional events. Precision fell by 14.48 percentage points, so a larger share of alerts were false alarms.</p>
+<details><summary>Study details and limitations</summary><p>Cloud-Based AI Solution Handling Imbalanced Dataset in Air Quality Prediction · April 2026 · Table 6.1</p><p>These results come from one historical dataset with 11 chemical and environmental inputs. Performance at other sites and in live operation remains untested.</p><a style="color:#98caff" href="AirShiftML.html">Try a separate synthetic example →</a></details></div></section>
 <section id="experience" class="two">
 <div class="intro"><div class="eyebrow">02 &nbsp; / &nbsp; Experience</div><h2>Professional experience</h2><p>My work spans research software, automotive testing and financial reporting. Across these roles, I’ve built interfaces that turn raw system data into information people can act on.</p></div>
 <div class="timeline">
@@ -225,9 +233,7 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 </div></section>
 <section id="education" class="two"><div class="intro"><div class="eyebrow">04 &nbsp; / &nbsp; Education</div><h2>Academic background</h2><p>My master’s research focused on identifying rare air-quality events that a model can miss even when its overall accuracy is high.</p></div>
 <div><div class="edu"><time>Oct 2022 — Aug 2026</time><h3>M.Sc. Automotive Software Engineering</h3><b>Technische Universität Chemnitz · Germany</b>
-<h4>Master’s thesis</h4><p>Cloud-Based AI Solutions for Handling Imbalanced Datasets in Air Quality Prediction</p>
-<p>I compared baseline models with resampling strategies such as SMOTE and ADASYN. I used precision, recall, F1 and ROC-AUC to assess how the models handled rare events.</p>
-<p><a href="AirShiftML.html" style="color:#174ee1">Explore a separate synthetic example →</a></p></div>
+<p><a style="color:#174ee1" href="#thesis">Read my air quality research findings →</a></p></div>
 <div class="edu"><time>2014 — 2018</time><h3>B.Sc. Software Engineering</h3><b>Virtual University of Pakistan</b></div>
 <div class="edu"><h4>Languages and mobility</h4><p>English C1 · German A2 speaking, B1 comprehension, actively improving · Class B driving licence.</p></div></div>
 </section></div>
@@ -323,16 +329,20 @@ const x=i=>32+420*i/600,y=v=>195-v*1.84
 for(let v=0;v<=100;v+=25)$('#grid').innerHTML+='<path d="M32 '+y(v)+'H452"/><text stroke="none" fill="#b8cac9" font-size="11" x="3" y="'+(y(v)+4)+'">'+v+'</text>'
 for(let i=0;i<=600;i+=100)$('#grid').innerHTML+='<text stroke="none" font-size="11" fill="#b8cac9" x="'+(x(i)-7)+'" y="215">'+i/10+'s</text>'
 for(const [key,k] of [['ideal',0],['actual',1]])$('#'+key).setAttribute('d',data.map((row,i)=>(i?'L':'M')+x(i)+' '+y(row[k])).join(' '))
-$('input').oninput=()=>{
- const i=+$('input').value,[a,b]=data[i]
+$('input[type=range]').oninput=()=>{
+ const i=+$('input[type=range]').value,[a,b]=data[i]
  $('#cursor').setAttribute('d','M'+x(i)+' 10 V195')
  $('#point').setAttribute('cx',x(i));$('#point').setAttribute('cy',y(b))
  $('#time').textContent=(i/10).toFixed(1)+' s'
  $('#delta').textContent='Δ '+(b-a).toFixed(2)+' km/h'
 }
-$('input').oninput()
+$('input[type=range]').oninput()
 
 const projects=[
+['TraceMatrixLab','Which tests should run again?','Trace 25 requirements across five builds. Inspect the evidence behind each blocker, then see which tests fit a limited rerun budget.','React|Node.js|SQLite','Automotive','#dce9fe'],
+['ChargeWindow','Planning an overnight EV charge','Compare immediate charging with a tariff-based schedule. Change the power limit or departure target to see when the cheapest hours alone are no longer enough.','React|Node.js|SQLite','Automotive','#d4ede3'],
+['BenchQueue','Scheduling a shared test lab','Fit 24 test suites onto three benches. Follow prerequisite chains and compare the time spent on changeovers with the cost of missing deadlines.','React|Node.js|SQLite','Automotive','#e2def9'],
+['StockPilotLab','How much stock is enough?','Replay 84 days of demand across 21 safety stock levels. Compare lost sales, holding costs and the share of orders filled from stock.','React|Node.js|SQLite','Logistics','#fae9cb'],
 ['FleetSignal','Fleet health and incident review','Investigate sensor deviations across 16 simulated vehicles. Compare signal histories, assign an owner and follow a case from investigation to resolution.','React|TypeScript|Recharts|C#|Python|SQLite','Automotive','#d7e6f2'],
 ['RouteFoundry','Delivery route planning','Place stops on a synthetic map, change van capacity or shift length and see which deliveries fit. Compare route distances and export a dispatch manifest.','Angular|Node.js|Fastify|SQLite','Logistics','#d5ebe0'],
 ['DriveSpec','Speed tracking validation','Compare commanded and measured speed, switch to absolute error and jump directly to each sustained failure. Try three tolerances to see how the verdict changes.','Angular|TypeScript|ASP.NET Core|Python|SQLite','Automotive','#d7e6f2'],
@@ -347,10 +357,22 @@ for(const [id,title,detail,stack,category,tint] of projects){
  node.innerHTML='<a class="cover" style="--bg:'+tint+'" href="'+id+'.html"><img loading="lazy" src="'+id+'.png" alt="Open '+id+' demo"></a><div class="copy"><small>'+id+' / '+category+'</small><h3>'+title+'</h3><p>'+detail+'</p><div class="tags">'+stack.split('|').map(s=>'<span>'+s+'</span>').join('')+'</div><div class="actions"><a class="btn" href="'+id+'.html">Try demo →</a><a href="https://github.com/salmankm9202/'+id+'">Source code</a></div></div>'
  $('#cards').append(node)
 }
+const searchBox=$('#projectSearch')
+function filterCards(){
+ const group=$('.filters button[aria-pressed=true]').textContent
+ let n=0
+ for(const a of document.querySelectorAll('#cards article')){
+ a.hidden=(group!=='All projects'&&!a.dataset.group.includes(group))||!a.textContent.toLowerCase().includes(searchBox.value.trim().toLowerCase())
+ if(!a.hidden)n++
+ }
+ $('#counter').textContent=n+' of '+projects.length+' projects'
+}
+searchBox.oninput=filterCards
 document.querySelectorAll('.filters button').forEach(btn=>btn.onclick=()=>{
  document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b===btn))
- document.querySelectorAll('article').forEach(a=>a.hidden=btn.textContent!=='All projects'&&!a.dataset.group.includes(btn.textContent))
+ filterCards()
 })
+filterCards()
 const form=$('#contactForm')
 function message(){
  const data=new FormData(form)
@@ -371,3 +393,4 @@ $('#copy').onclick=async()=>{
  catch{$('#status').textContent=text;$('#status').style.whiteSpace='pre-wrap'}
 }
 </script></html>
+
