@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img"><title>A silver sports coupe with sensor callouts</title><defs>
+ <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#0d54dc"/><stop offset="1" stop-color="#102581"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" stroke="#fff" opacity=".095" fill="none"/></pattern>
+ <radialGradient id="shine"><stop stop-color="#acf6ff" stop-opacity=".4"/><stop offset="1" stop-color="#7ee2ff" stop-opacity="0"/></radialGradient>
+ </defs><path fill="url(#bg)" d="M0 0H720V440H0Z"/><path fill="url(#grid)" d="M0 0H720V440H0Z"/>
+ <ellipse cx="413" cy="210" rx="430" ry="260" fill="url(#shine)"/><defs>
+<linearGradient id="body" x1=".15" x2=".22" y2="1"><stop stop-color="#b3d6ff"/><stop offset=".31" stop-color="#ffffff"/><stop offset=".55" stop-color="#b3dcff"/><stop offset=".6" stop-color="#f2fbff"/><stop offset=".86" stop-color="#5994e4"/><stop offset="1" stop-color="#174288"/></linearGradient>
+<linearGradient id="window" x2=".45" y2="1"><stop stop-color="#8baee0"/><stop offset=".45" stop-color="#163d8b"/><stop offset="1" stop-color="#041d50"/></linearGradient>
+<radialGradient id="alloy"><stop stop-color="#0d3475"/><stop offset=".62" stop-color="#061738"/><stop offset=".92" stop-color="#3262b3"/><stop offset="1" stop-color="#caedff"/></radialGradient>
+<g id="wheel">
+<circle r="56" fill="#051536" stroke="#5986c4" stroke-width="2"/><circle r="49" fill="none" stroke="#24477b" stroke-dasharray="1 3" stroke-width="3"/>
+<circle r="43" fill="url(#alloy)"/><circle r="30" fill="none" stroke="#536c95" stroke-width="7"/><circle r="31" fill="none" stroke="#172a53" stroke-width="2" stroke-dasharray="2 5"/>
+<path d="M-28 -15Q-37 0 -29 16" fill="none" stroke="#e4fc72" stroke-width="7"/><path transform="rotate(0)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(36)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(72)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(108)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(144)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(180)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(216)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(252)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(288)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><path transform="rotate(324)" d="M-3 -7L-5 -32L1 -41L6 -40L0 -29L4 -6Z" fill="#94b9e5" stroke="#edf9ff" stroke-width=".7"/><circle r="11" fill="#082652" stroke="#d1efff" stroke-width="2"/><circle r="4" fill="#88b6f7"/></g></defs>
+<g fill="none" stroke="#e0f4ff" opacity=".23">
+<circle cx="371" cy="234" r="190" stroke-dasharray="4 6"/><circle cx="371" cy="234" r="179"/>
+<path d="M0 309H720M0 296H720M185 43V386M539 34V379M28 216H703M0 182H720" stroke-dasharray="5 5"/>
+</g>
+<g stroke="#c5ebff" stroke-width="2" opacity=".48"><path d="M0 238H91M12 255H95M0 270H80M15 284H98M60 206H182M144 174H213M588 321H720"/></g>
+<ellipse cx="356" cy="323" rx="309" ry="13" fill="#051743" opacity=".54"/>
+<path d="M66 256L96 216L608 229L653 269L620 288L110 292Z" fill="#061635"/>
+<path d="M66 230L85 216L81 196L149 193Q184 189 256 158Q288 144 357 146Q414 145 484 192L571 206Q621 214 644 232L657 255L651 269L661 281L598 287C608 174 468 180 479 287L245 287C252 177 116 182 125 286L77 273L62 251Z" fill="url(#body)" stroke="#dfedff" stroke-width="1.4"/>
+<path d="M185 195Q270 153 329 153Q389 150 466 195Q290 189 185 195Z" fill="url(#window)" stroke="#112e69" stroke-width="3"/>
+<path d="M243 187Q281 167 318 161L300 190H227Z" fill="#6da6ee" opacity=".48"/>
+<path d="M308 194L331 151H342L322 194ZM386 158L432 192H448L406 167" fill="#081d48"/>
+<path d="M331 155L312 192M452 195L452 206Q461 251 443 267L297 273L264 245L231 202" stroke="#3b6397" fill="none"/>
+<path d="M91 213Q170 187 275 206Q384 211 537 200Q446 218 243 214L211 202Z" fill="#fafdff"/>
+<path d="M256 226L462 211L337 233L301 247Z" fill="#5293db" opacity=".63"/>
+<path d="M250 276Q352 272 474 249L469 263L433 276Z" fill="#2457a1"/>
+<path d="M247 282H478L470 289H244Z" fill="#10264e"/>
+<path d="M254 208L280 208" stroke="#174380" stroke-width="4" stroke-linecap="round"/>
+<path d="M416 191L428 182L451 186L446 195L425 198Z" fill="#123772" stroke="#99ccff"/>
+<path d="M576 220L637 230L644 241L601 236Z" fill="#061b47"/><path d="M593 225L636 233L638 236L608 232Z" fill="#c1fffa"/>
+<path d="M607 253L656 251L647 269L614 277Z" fill="#0b2854"/><path d="M605 282L662 277L667 284L596 290Z" fill="#061b47"/>
+<path d="M81 200L143 201L122 211L82 211Z" fill="#1c3775"/><path d="M83 204H129" stroke="#ff697a" stroke-width="4"/>
+<path d="M63 250L108 260L120 282L76 273Z" fill="#0c2857"/>
+<use href="#wheel" x="185" y="268"/><use href="#wheel" x="539" y="268"/>
+<g fill="none" stroke="#caf8f8" stroke-width="1.4"><path d="M131 213L83 150V118H40M541 207L579 124H674M185 339V361M539 339V361M185 351H539"/><path d="M193 347L185 351L193 355M531 347L539 351L531 355"/></g>
+<g fill="#d8ff83" stroke="#1746b0" stroke-width="3"><circle cx="131" cy="213" r="6"/><circle cx="541" cy="207" r="6"/></g>
+<g fill="#fff" font-family="monospace" font-size="14" letter-spacing="1"><text x="40" y="108">VOLTAGE</text><text x="573" y="113">VIBRATION</text><text x="297" y="376">SENSOR NETWORK</text></g></svg>

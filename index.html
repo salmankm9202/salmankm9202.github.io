@@ -2,9 +2,10 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="ms.svg" type="image/svg+xml"><link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
 <title>Muhammad Salman | Automotive Software &amp; Full-Stack Engineer</title>
 <meta name="description" content="Hannover-based software engineer with an M.Sc. from TU Chemnitz. Explore eight interactive projects in automotive testing, .NET, Python, React, Angular and machine learning.">
-<meta name="theme-color" content="#102729">
+<meta name="theme-color" content="#f7f9ff">
 <style>
 :root{--ink:#102729;--paper:#f6f7f2;--muted:#506463;--teal:#006d5f;--mint:#baf298;--line:#d4ded7}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
@@ -26,7 +27,7 @@ h1 span{color:var(--mint)}h2{font-size:clamp(34px,4vw,54px);margin:12px 0 20px}
 h3{font-size:26px}h4{font-size:17px}p{color:var(--muted)}.dark p{color:#cadbd6}
 .hero h3{font-size:clamp(19px,1.7vw,24px);letter-spacing:-.025em;line-height:1.35}
 .hero p{max-width:540px;margin:16px 0 25px;font-size:17px}.actions{font-size:14px;gap:19px}
-figure{border-radius:20px;padding:26px;background:#0c2427b8;border:1px solid #78a59a5e;min-width:0;box-shadow:0 24px 60px #04111240}
+figure{border-radius:20px;padding:26px;background:#07132e8c;border:1px solid #78a59a5e;min-width:0;box-shadow:0 24px 60px #04111240}
 small,.eyebrow,time{font:12px/1.6 ui-monospace,monospace;letter-spacing:1px;color:var(--teal);text-transform:uppercase}
 .dark small,.dark .eyebrow{color:#a3c5bb}figure svg{width:100%;display:block;margin:18px 0}figure b{font-size:21px}
 figure output{color:var(--mint);font:14px monospace}figure .row{gap:8px}figcaption{font-size:13px;color:#b8d1ca}
@@ -62,18 +63,129 @@ footer{border-top:1px solid #ffffff30;padding:24px 0;font-size:14px}footer a{col
 @media(max-width:600px){nav{order:3;width:100%;justify-content:space-between;font-size:13px;gap:4px}.hero{padding:38px 0}.ribbon,.skills{grid-template-columns:1fr;gap:14px}.hero .actions{gap:12px}.hero p{font-size:16px}figure,form{padding:17px}.actions{gap:14px}.filters button{padding:7px 11px}.btn{padding:11px 14px}.hero .badge{font-size:12px}figure output{font-size:12px}.grid{gap:16px}h3{font-size:23px}form .grid{grid-template-columns:1fr}.dark .eyebrow{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media print{body,.dark,.dark p,.dark small,.dark .eyebrow,dt{color:black;background:white}figure,header,.actions,.filters,form,.cover,footer{display:none}.two,.hero,#contact{display:block;padding:10px 0}.job,article,.edu{break-inside:avoid}section{padding:15px 0}h1,h1 span,.badge{color:black;font-size:28px}h2{font-size:24px}.copy{padding:12px}}
+@font-face{font-family:Manrope;src:url(manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+:root{--ink:#0d1936;--muted:#4b5873;--paper:#f7f9ff;--line:#dce3f1;--teal:#174ee1;--mint:#b5d9ff}
+body{font-family:Manrope,Arial,sans-serif;line-height:1.65}
+.wrap{width:min(1220px,90%)}
+#top{background:radial-gradient(ellipse at 92% 15%,#dce7ff,transparent 56%),linear-gradient(#f8faff,#fff);color:var(--ink);border-bottom:1px solid var(--line)}
+header{border-color:#10204719;padding:19px 0}
+nav{gap:32px}nav a,button,.btn,.actions a{font-weight:720}
+.logo{color:white;background:var(--teal);border-radius:14px 14px 14px 3px;letter-spacing:-1.8px;box-shadow:0 6px 18px #3462ed33}
+.btn{border-radius:30px;padding:12px 21px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #214bd023}
+.outline{background:var(--ink);color:white;border:0}
+.lime{background:#1a51e3;color:white}
+.hero{grid-template-columns:.98fr 1.02fr;gap:5%;padding:70px 0 60px}
+.hero>div{min-width:0}.hero h1{font-size:clamp(57px,6.22vw,89px);letter-spacing:-.077em;font-weight:800;line-height:1.03;margin:18px 0 22px}
+.hero h1 span{color:var(--teal)}
+.hero h3{font-weight:740;letter-spacing:-.04em;font-size:clamp(19px,1.65vw,24px)}
+.hero p{font-size:16px;line-height:1.72;margin:14px 0 26px;max-width:490px}
+.hero .badge{font-size:12px;letter-spacing:0;color:#11604b;font-weight:740;background:#e3f8ef;padding:6px 13px;border-radius:20px}
+.hero .dot{width:7px;height:7px;box-shadow:0 0 0 3px #1daa751c;background:#119361}
+.hero .actions a:not(.btn){display:inline-flex;gap:7px;align-items:center}
+.hero .actions svg{width:19px;height:19px}
+.ribbon{border-color:var(--line);padding:26px 0 30px}
+.ribbon div{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}
+.ribbon div+div{border-left:1px solid var(--line);padding-left:28px}
+.ribbon svg{width:44px;height:44px;padding:10px;border-radius:14px;background:#edf3ff;color:var(--teal);grid-row:1/3}
+.ribbon b{font-size:14px;letter-spacing:-.02em}.ribbon small{font:700 12px Manrope,sans-serif;color:#61718c;text-transform:none;letter-spacing:0}
+#spotlight{touch-action:pan-y;position:relative;background:#0e1c44;border-radius:26px;overflow:hidden;box-shadow:0 25px 54px -24px #0828787a;isolation:isolate;color:white}
+#spotlight:focus-visible{outline-offset:4px}
+.slide{margin:0;display:block;position:relative;overflow:hidden}
+.slide img{width:100%;display:block;user-select:none;pointer-events:none}
+.slide .index{position:absolute;inset:6% 6% auto;display:flex;justify-content:space-between;align-items:center;font:600 11px/1.4 monospace;letter-spacing:1px;color:#fff}
+.slide .index span{border-radius:20px;background:#051d4c61;padding:6px 10px}
+#spotlight .base{padding:20px 6% 22px;background:#0c1939}
+#spotlight h3{font-size:24px;letter-spacing:-.04em}
+#spotlight h3 a{font-weight:750}
+#spotlight .description{display:block;color:#c5d3ef;font-size:13px;margin-top:4px}
+#spotlight .controls{display:flex;gap:8px;align-items:center}
+.round{height:40px;width:40px;display:grid;place-items:center;border:1px solid #ffffff50;border-radius:50%;transition:background .2s}
+.round:hover{background:#ffffff26}
+.round svg{width:19px;height:19px}
+#dots{display:flex;align-items:center;gap:7px;flex:1}
+#dots button{height:24px;width:26px;display:grid;align-items:center}
+#dots button:before{content:'';height:4px;background:#ffffff40;display:block;border-radius:5px}
+#dots button[aria-pressed=true]:before{background:#95d2ff}
+#spotlight .bottom{display:flex;align-items:center;gap:16px;margin-top:13px}
+#spotlight .bottom a{font-weight:700;font-size:13px;color:#c1daff}
+#autoplay{height:32px;width:32px;background:#0a183987;border:1px solid #ffffff55;border-radius:50%;display:grid;place-items:center;color:white}
+#autoplay svg{width:15px;height:15px}
+#spotlight .topline{display:flex;align-items:center;gap:12px}
+#spotlight [hidden]{display:none}
+@keyframes arrive{from{transform:translateX(12px);opacity:.6}to{transform:translateX(0);opacity:1}}
+.enter{animation:arrive .38s ease-out}
+h2{letter-spacing:-.06em;font-weight:800}h3{font-weight:760}
+.eyebrow,time,small{font:750 11px/1.6 Manrope,sans-serif;letter-spacing:1.5px}
+.eyebrow{display:flex;gap:10px;align-items:center}
+.eyebrow:before{content:'';width:22px;height:2px;background:currentColor}
+.lead{font-size:16px;max-width:740px}
+#work{padding-top:62px}
+.filters button{border-color:#ced7ea;background:white;font-weight:650}
+.filters button[aria-pressed=true]{background:var(--teal);border-color:var(--teal)}
+article{border-radius:22px;box-shadow:0 6px 22px #1c356507;transition:box-shadow .25s,border-color .25s}
+article:hover{box-shadow:0 16px 32px #10347010;border-color:#adbfea}
+.cover{background:linear-gradient(120deg,var(--bg),#f7faff);position:relative}
+.cover img{transition:transform .35s;box-shadow:0 10px 30px #20376426}
+.cover:hover img{transform:translateY(-6px) scale(1.02)}
+.tags span{background:#eff3ff;color:#284582;border-radius:7px;font-size:12px}
+.copy{padding:28px}.copy h3{font-size:27px}
+#lab{background:linear-gradient(115deg,#0d1a3b,#123484);border-radius:26px;padding:4%;display:grid;grid-template-columns:.9fr 1fr;gap:6%;align-items:center;margin:52px 0 0;color:white}
+#lab p{color:#c4d2ed}#lab h2{font-size:clamp(31px,3vw,43px)}
+#lab .eyebrow,figure small{color:#addaff}
+#lab .btn{margin-top:20px;background:white;color:var(--ink)}
+figure{background:#07132e8c;box-shadow:none;border:1px solid #ffffff33}
+#lab figure a{color:white}
+.skills div,.edu{border-radius:18px;box-shadow:0 4px 18px #0e204406}
+.timeline{border-color:#c7d3ee}.job h4{font-weight:700}
+.dark{background:radial-gradient(ellipse at 5% 90%,#163886,transparent 70%),#091633}
+.dark p{color:#c7d5ef}#top .hero p{color:#394964}dt{color:#b7c9ed}.dark form p{color:var(--muted)}
+form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
+@media(min-width:881px) and (max-width:1060px){.hero{gap:3%}.hero .actions{gap:12px}.ribbon div+div{padding-left:12px}.ribbon b{font-size:12px}.hero .actions a{font-size:13px}.hero .btn{padding:12px 16px}}
+@media(max-width:880px){.hero{grid-template-columns:1fr;gap:32px;padding:42px 0}.hero h1{font-size:clamp(56px,11vw,79px)}.hero p{max-width:640px}.ribbon div{display:block}.ribbon svg{display:block;margin-bottom:8px}.ribbon b{display:block;font-size:12px}.ribbon div+div{padding-left:14px}nav{gap:14px}#lab{grid-template-columns:1fr;gap:24px;padding:26px}.hero #spotlight{width:100%;max-width:630px;justify-self:center}}
+@media(max-width:600px){header{padding:15px 0;gap:14px}.hero{padding:32px 0;gap:27px}.hero h1{font-size:clamp(46px,12.5vw,65px);margin:16px 0}.hero .badge{font-size:11px;padding:5px 10px}.hero p{font-size:15px;margin:10px 0 18px}.hero h3{font-size:18px}.hero .actions{gap:14px}.hero .actions a{font-size:13px}.hero .actions a:not(.btn){gap:5px}.hero .actions svg{width:16px;height:16px}.btn{padding:11px 15px}.ribbon div,.ribbon div+div{border:0;padding:0;display:grid}.ribbon svg{margin:0}.ribbon{padding:20px 0;gap:12px}.ribbon b{font-size:13px}.slide .index{font-size:9px;inset:4% 5% auto}.slide .index span{padding:4px 8px}#spotlight{border-radius:18px}#spotlight h3{font-size:20px}#spotlight .description{font-size:12px}#spotlight .base{padding:15px 16px}#spotlight .bottom{margin-top:10px}.round{width:36px;height:36px}#spotlight .bottom a{font-size:12px}#dots button{width:18px}#work{padding-top:42px}.copy{padding:20px}.copy h3{font-size:23px}.filters button{font-size:13px}#lab{padding:22px 16px;margin-top:26px}#lab figure{padding:14px}figure small{font-size:10px}.hero .actions .btn{padding:11px 13px}#autoplay{width:28px;height:28px}}
+@media(max-width:380px){.hero .actions svg{display:none}.hero .actions{gap:10px}.hero .actions a{font-size:12px}.hero .badge{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.enter{animation:none!important}}
+@media print{#spotlight,#lab,.ribbon svg{display:none}#top,.dark{background:white}.hero h1,.hero h1 span{color:black}.hero h1{font-size:32px}.hero{padding:10px 0}.ribbon div{display:block}article[hidden]{display:block}}
 </style>
 <div class="dark" id="top"><div class="wrap">
 <header><a class="logo" href="#top" aria-label="Muhammad Salman home">MS</a>
 <nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
 <a class="btn outline" href="#contact">Contact me</a></header>
 <main class="hero"><div><div class="badge"><span class="dot"></span>Open to work · Germany, Austria &amp; Switzerland</div>
-<h1>Muhammad<br><span>Salman</span></h1>
+<h1>Muhammad<br><span>Salman.</span></h1>
 <h3>Automotive software &amp; full-stack engineer</h3>
-<p>I build tools that help engineers test vehicle software and understand simulation data. At TU Chemnitz, I connected a Unity driving simulator to C# APIs, Python experiments and SQL databases.</p>
-<div class="actions"><a class="btn lime" href="#work">Explore eight projects ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/">LinkedIn</a><a href="https://github.com/salmankm9202">GitHub</a></div>
+<p>I build automotive test tools, simulation dashboards and data pipelines with C# and Python. Explore my work in vehicle diagnostics, logistics and machine learning.</p>
+<div class="actions"><a class="btn lime" href="#work">View projects ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2M5 9v10h3V9zm1.5-5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M10 9v10h3v-5.2c0-3 4-3.3 4 0V19h3v-6c0-5-5-5-7-2.7V9Z" fill-rule="evenodd"/></svg>LinkedIn</a><a href="https://github.com/salmankm9202"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.6V20c-3 .6-3.7-1.3-3.7-1.3-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.5 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3 1a10 10 0 0 1 5.6 0c2.1-1.3 3-1 3-1 .6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5 5.5.4.3.7 1 .7 2v2.9c0 .4.2.7.8.6A11 11 0 0 0 12 1Z"/></svg>GitHub</a></div>
 </div>
-<figure><div class="row"><small>DriveSpec / Synthetic data</small><output id="time"></output></div>
+<div id="spotlight" role="region" aria-roledescription="carousel" aria-label="Featured engineering projects" tabindex="0">
+<div class="slide">
+<img id="art" src="fleet-art.svg" width="720" height="440" style="height:auto" alt="Silver sports coupe with voltage and vibration sensors" draggable="false">
+<div class="index"><span>FEATURED &nbsp; / &nbsp; <b id="count">01</b> — 03</span><button id="autoplay" aria-label="Pause slideshow"></button></div>
+</div>
+<div class="base">
+<div class="row"><div id="caption" aria-live="off"><h3><a id="projectName" href="FleetSignal.html">FleetSignal</a></h3>
+<span class="description" id="projectInfo">Fleet health &amp; incident review</span></div>
+<div class="controls">
+<button class="round" id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<button class="round" id="next" aria-label="Next project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12H20m-7-7 7 7-7 7"/></svg></button>
+</div></div>
+<div class="bottom"><div id="dots"></div><a href="FleetSignal.html" id="openProject">Try interactive demo →</a></div>
+</div></div>
+</main>
+<div class="ribbon"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><small>Location</small><b>Hannover, Germany · Open to relocation</b></div>
+<div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 10h18M8 15l3 3 5-5"/></svg><small>Availability</small><b>Immediate · Full-time · DACH region</b></div>
+<div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M1 9l11-6 11 6-11 6-11-6Zm4 3v6q7 5 14 0v-6m3-2v7"/></svg><small>Qualification</small><b>M.Sc. Automotive Software Engineering</b></div></div>
+</div></div>
+<div class="wrap">
+<section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Project showcase</h2>
+<p class="lead">Eight interactive demos, from fleet monitoring to air-quality prediction. Each project includes source code and synthetic data.</p>
+<div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button><button aria-pressed="false">React</button><button aria-pressed="false">Angular</button></div>
+<div id="cards" class="grid"></div>
+<div id="lab"><div><div class="eyebrow">Interactive example · DriveSpec</div>
+<h2>When does a speed mismatch matter?</h2>
+<p>At 15 seconds, the simulated vehicle is 10.74 km/h below its target. Move the slider to inspect the difference, then open DriveSpec to see which deviations lasted long enough to fail the test.</p>
+<a class="btn" href="DriveSpec.html">Explore validation results →</a></div><figure><div class="row"><small>DriveSpec / Synthetic data</small><output id="time"></output></div>
 <div class="row" style="margin-top:14px"><b>Speed tracking</b><small>km/h</small></div>
 <svg viewBox="0 0 470 223" role="img" aria-label="Target and measured speed over sixty seconds">
 <g stroke="#ffffff22" id="grid"></g>
@@ -84,16 +196,7 @@ footer{border-top:1px solid #ffffff30;padding:24px 0;font-size:14px}footer a{col
 <div class="row"><figcaption>┄ Target &nbsp; <span style="color:#bcf394">━ Measured</span></figcaption><output id="delta"></output></div>
 <input aria-label="Inspect drive time" type="range" min="0" max="600" value="150">
 <div class="row"><figcaption>Drag to inspect the error.</figcaption><a href="DriveSpec.html">Open demo →</a></div>
-</figure></main>
-<div class="ribbon"><div><small>Location</small><b>Hannover, Germany · Open to relocation</b></div>
-<div><small>Availability</small><b>Immediately · Full-time · DACH region</b></div>
-<div><small>Qualification</small><b>M.Sc. Automotive Software Engineering</b></div></div>
-</div></div>
-<div class="wrap">
-<section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Engineering projects</h2>
-<p class="lead">Explore eight interactive projects. Investigate sensor alerts, plan deliveries or analyze driving data in your browser. The five report explorers use precomputed synthetic examples. Their repositories include local APIs for custom datasets.</p>
-<div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button><button aria-pressed="false">React</button><button aria-pressed="false">Angular</button></div>
-<div id="cards" class="grid"></div>
+</figure></div>
 </section>
 <section id="experience" class="two">
 <div class="intro"><div class="eyebrow">02 &nbsp; / &nbsp; Experience</div><h2>Professional experience</h2><p>My work spans research software, automotive testing and financial reporting. Across these roles, I’ve built interfaces that turn raw system data into information people can act on.</p></div>
@@ -124,7 +227,7 @@ footer{border-top:1px solid #ffffff30;padding:24px 0;font-size:14px}footer a{col
 <div><div class="edu"><time>Oct 2022 — Aug 2026</time><h3>M.Sc. Automotive Software Engineering</h3><b>Technische Universität Chemnitz · Germany</b>
 <h4>Master’s thesis</h4><p>Cloud-Based AI Solutions for Handling Imbalanced Datasets in Air Quality Prediction</p>
 <p>I compared baseline models with resampling strategies such as SMOTE and ADASYN. I used precision, recall, F1 and ROC-AUC to assess how the models handled rare events.</p>
-<p><a href="AirShiftML.html" style="color:#006d5f">Explore a separate synthetic example →</a></p></div>
+<p><a href="AirShiftML.html" style="color:#174ee1">Explore a separate synthetic example →</a></p></div>
 <div class="edu"><time>2014 — 2018</time><h3>B.Sc. Software Engineering</h3><b>Virtual University of Pakistan</b></div>
 <div class="edu"><h4>Languages and mobility</h4><p>English C1 · German A2 speaking, B1 comprehension, actively improving · Class B driving licence.</p></div></div>
 </section></div>
@@ -147,6 +250,74 @@ footer{border-top:1px solid #ffffff30;padding:24px 0;font-size:14px}footer a{col
 <script>
 
 const $=s=>document.querySelector(s)
+const featured=[
+ ['FleetSignal','Fleet health & incident review','fleet-art.svg','Silver sports coupe with voltage and vibration sensors'],
+ ['RouteFoundry','Delivery route optimization','route-art.svg','Three delivery routes from a shared depot'],
+ ['AirShiftML','Air-quality spike prediction','air-art.svg','Layered curves showing a rare pollution spike']
+]
+const slider=$('#spotlight')
+const motion=matchMedia('(prefers-reduced-motion: reduce)')
+let idx=0,timer,playing=!motion.matches,hover=false,visible=true
+function schedule(){
+ clearTimeout(timer)
+ if(playing&&!hover&&visible&&!document.hidden)timer=setTimeout(()=>display(idx+1),7500)
+}
+function autoplay(on){
+ playing=on
+ $('#autoplay').setAttribute('aria-label',on?'Pause slideshow':'Play slideshow')
+ $('#autoplay').innerHTML='<svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path d="'+(on?'M4 3h4v14H4zm8 0h4v14h-4z':'M5 2L18 10L5 18Z')+'"/></svg>'
+ $('#caption').setAttribute('aria-live',on?'off':'polite')
+ schedule()
+}
+function display(index,manual=false){
+ if(manual)autoplay(false)
+ idx=(index+featured.length)%featured.length
+ const [name,desc,src,alt]=featured[idx]
+ $('#art').src=src;$('#art').alt=alt
+ $('#count').textContent='0'+(idx+1)
+ $('#projectName').textContent=name
+ $('#projectInfo').textContent=desc
+ $('#projectName').href=$('#openProject').href=name+'.html'
+ for(const el of [$('#art'),$('#caption')]){
+   el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter')
+ }
+ Array.from($('#dots').children).forEach((dot,i)=>dot.setAttribute('aria-pressed',idx===i))
+ schedule()
+}
+featured.forEach(([name,,src],i)=>{
+ const btn=document.createElement('button')
+ btn.setAttribute('aria-label','Show '+name)
+ btn.setAttribute('aria-pressed',i===0)
+ btn.onclick=()=>display(i,true)
+ $('#dots').append(btn)
+ const img=new Image();img.src=src
+})
+$('#prev').onclick=()=>display(idx-1,true)
+$('#next').onclick=()=>display(idx+1,true)
+$('#autoplay').onclick=()=>{hover=false;autoplay(!playing)}
+slider.addEventListener('keydown',e=>{
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){
+   e.preventDefault();display(idx+(e.key==='ArrowRight'?1:-1),true)
+ }
+})
+slider.addEventListener('focusin',e=>{if(e.target!==$('#autoplay'))autoplay(false)})
+slider.addEventListener('mouseenter',()=>{hover=true;schedule()})
+slider.addEventListener('mouseleave',()=>{hover=false;schedule()})
+let touch
+slider.addEventListener('touchstart',e=>{touch=e.touches[0];clearTimeout(timer)},{passive:true})
+slider.addEventListener('touchend',e=>{
+ if(!touch)return
+ const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY
+ touch=null
+ if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.4)display(idx+(dx<0?1:-1),true)
+ else schedule()
+},{passive:true})
+slider.addEventListener('touchcancel',()=>{touch=null;schedule()})
+document.addEventListener('visibilitychange',schedule)
+motion.addEventListener('change',()=>autoplay(!motion.matches))
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;schedule()}).observe(slider)
+autoplay(playing)
+
 const data=[[34.0, 34.0], [34.36, 34.51], [34.74, 35.03], [35.12, 35.54], [35.51, 36.05], [35.91, 36.54], [36.31, 37.01], [36.72, 37.45], [37.13, 37.88], [37.54, 38.27], [37.96, 38.64], [38.38, 38.99], [38.81, 39.31], [39.23, 39.62], [39.65, 39.91], [40.08, 40.18], [40.5, 40.46], [40.92, 40.73], [41.34, 41.01], [41.76, 41.3], [42.17, 41.6], [42.58, 41.93], [42.99, 42.27], [43.39, 42.64], [43.78, 43.03], [44.17, 43.45], [44.55, 43.89], [44.92, 44.35], [45.29, 44.82], [45.65, 45.3], [46.01, 45.8], [46.35, 46.29], [46.69, 46.77], [47.01, 47.25], [47.33, 47.7], [47.64, 48.13], [47.94, 48.54], [48.23, 48.91], [48.51, 49.24], [48.79, 49.53], [49.05, 49.79], [49.3, 50.01], [49.54, 50.18], [49.78, 50.33], [50.0, 50.44], [50.22, 50.52], [50.42, 50.59], [50.62, 50.64], [50.8, 50.67], [50.98, 50.71], [51.15, 50.74], [51.31, 50.79], [51.47, 50.85], [51.61, 50.92], [51.75, 51.02], [51.89, 51.14], [52.01, 51.28], [52.13, 51.44], [52.24, 51.63], [52.35, 51.83], [52.46, 52.05], [52.55, 52.29], [52.65, 52.52], [52.74, 52.76], [52.83, 53.0], [52.91, 53.23], [53.0, 53.44], [53.08, 53.63], [53.16, 53.8], [53.24, 53.95], [53.32, 54.06], [53.4, 54.15], [53.48, 54.2], [53.56, 54.23], [53.65, 54.24], [53.73, 54.22], [53.82, 54.19], [53.92, 54.14], [54.01, 54.09], [54.11, 54.05], [54.22, 54.01], [54.33, 53.98], [54.45, 53.97], [54.58, 53.99], [54.71, 54.04], [54.84, 54.12], [54.99, 54.24], [55.14, 54.4], [55.3, 54.59], [55.47, 54.82], [55.65, 55.09], [55.84, 55.38], [56.03, 55.71], [56.24, 56.05], [56.45, 56.41], [56.68, 56.79], [56.91, 57.17], [57.16, 57.54], [57.41, 57.92], [57.68, 58.28], [57.95, 58.62], [58.23, 58.95], [58.53, 59.26], [58.83, 59.55], [59.15, 59.82], [59.47, 60.07], [59.81, 60.3], [60.15, 60.51], [60.51, 60.72], [60.87, 60.92], [61.24, 61.11], [61.62, 61.32], [62.01, 61.53], [62.4, 61.75], [62.81, 61.99], [63.22, 62.24], [63.63, 62.52], [64.05, 62.82], [64.48, 63.15], [64.92, 63.49], [65.35, 63.85], [65.8, 64.22], [66.24, 64.6], [66.69, 64.98], [67.14, 65.36], [67.59, 65.72], [68.05, 66.07], [68.5, 66.39], [68.95, 66.67], [69.4, 66.92], [69.85, 67.12], [70.3, 67.28], [70.75, 67.39], [71.19, 67.44], [71.62, 67.45], [72.05, 67.41], [72.48, 67.33], [72.89, 67.21], [73.3, 67.06], [73.7, 66.9], [74.1, 66.72], [74.48, 66.54], [74.85, 66.38], [75.21, 66.24], [75.56, 66.13], [75.89, 66.06], [76.21, 66.05], [76.52, 66.09], [76.81, 66.2], [77.09, 66.37], [77.35, 66.61], [77.59, 66.92], [77.82, 67.29], [78.03, 67.73], [78.22, 68.22], [78.39, 68.75], [78.54, 69.33], [78.67, 69.93], [78.78, 70.54], [78.87, 71.16], [78.93, 71.77], [78.98, 72.36], [79.0, 72.92], [79.0, 73.44], [78.98, 73.91], [78.94, 74.32], [78.87, 74.68], [78.78, 74.97], [78.66, 75.2], [78.52, 75.36], [78.36, 75.45], [78.17, 75.49], [77.96, 75.46], [77.73, 75.38], [77.47, 75.26], [77.19, 75.09], [76.88, 74.89], [76.55, 74.66], [76.2, 74.41], [75.82, 74.14], [75.43, 73.86], [75.01, 73.56], [74.56, 73.26], [74.1, 72.94], [73.62, 72.62], [73.11, 72.29], [72.59, 71.95], [72.04, 71.59], [71.48, 71.22], [70.89, 70.82], [70.29, 70.39], [69.67, 69.94], [69.04, 69.45], [68.39, 68.91], [67.72, 68.34], [67.04, 67.73], [66.34, 67.06], [65.64, 66.36], [64.92, 65.61], [64.19, 64.82], [63.44, 63.99], [62.69, 63.13], [61.93, 62.25], [61.16, 61.34], [60.39, 60.42], [59.61, 59.49], [58.82, 58.56], [58.03, 57.63], [57.24, 56.72], [56.44, 55.83], [55.64, 54.96], [54.85, 54.11], [54.05, 53.3], [53.25, 52.51], [52.46, 51.76], [51.67, 51.04], [50.88, 50.35], [50.1, 49.69], [49.32, 49.04], [48.56, 48.42], [47.79, 47.81], [47.04, 47.2], [46.3, 46.6], [45.57, 46.0], [44.85, 45.39], [44.14, 44.78], [43.44, 44.14], [42.76, 43.5], [42.09, 42.84], [41.44, 42.16], [40.8, 41.47], [40.17, 40.77], [39.57, 40.07], [38.98, 39.36], [38.41, 38.65], [37.86, 37.95], [37.33, 37.27], [36.82, 36.61], [36.32, 35.98], [35.85, 35.38], [35.4, 34.82], [34.97, 34.31], [34.56, 33.84], [34.17, 33.43], [33.81, 33.06], [33.46, 32.75], [33.14, 32.49], [32.85, 32.27], [32.57, 32.11], [32.32, 31.98], [32.08, 31.89], [31.88, 31.83], [31.69, 31.79], [31.53, 31.77], [31.38, 31.77], [31.27, 31.77], [31.17, 31.77], [31.09, 31.77], [31.04, 31.77], [31.01, 31.75], [30.99, 31.73], [31.0, 31.7], [31.03, 31.66], [31.08, 31.62], [31.15, 31.57], [31.23, 31.54], [31.34, 31.58], [31.46, 31.99], [31.6, 33.3], [31.76, 35.36], [31.93, 36.51], [32.12, 35.48], [32.32, 33.53], [32.54, 32.37], [32.77, 32.13], [33.02, 32.28], [33.28, 32.55], [33.55, 32.86], [33.83, 33.22], [34.12, 33.61], [34.42, 34.03], [34.73, 34.47], [35.05, 34.94], [35.38, 35.41], [35.71, 35.89], [36.05, 36.37], [36.39, 36.85], [36.74, 37.31], [37.1, 37.75], [37.45, 38.17], [37.81, 38.56], [38.18, 38.92], [38.54, 39.26], [38.9, 39.57], [39.27, 39.85], [39.63, 40.11], [40.0, 40.35], [40.36, 40.57], [40.72, 40.78], [41.07, 40.99], [41.43, 41.2], [41.77, 41.41], [42.12, 41.63], [42.46, 41.87], [42.79, 42.12], [43.12, 42.4], [43.45, 42.7], [43.76, 43.02], [44.07, 43.37], [44.38, 43.73], [44.67, 44.12], [44.96, 44.52], [45.24, 44.93], [45.51, 45.34], [45.78, 45.75], [46.03, 46.16], [46.28, 46.55], [46.52, 46.92], [46.75, 47.27], [46.97, 47.59], [47.18, 47.87], [47.39, 48.12], [47.58, 48.33], [47.77, 48.51], [47.95, 48.64], [48.12, 48.74], [48.28, 48.81], [48.44, 48.85], [48.59, 48.86], [48.73, 48.86], [48.86, 48.84], [48.98, 48.82], [49.1, 48.79], [49.22, 48.78], [49.32, 48.77], [49.43, 48.78], [49.52, 48.82], [49.61, 48.87], [49.7, 48.95], [49.79, 49.06], [49.87, 49.19], [49.95, 49.35], [50.02, 49.53], [50.09, 49.73], [50.17, 49.93], [50.24, 50.15], [50.31, 50.37], [50.38, 50.59], [50.45, 50.8], [50.52, 51.0], [50.6, 51.18], [50.67, 51.34], [50.75, 51.48], [50.83, 51.59], [50.92, 51.68], [51.01, 51.74], [51.1, 51.77], [51.2, 51.79], [51.31, 51.79], [51.42, 51.78], [51.54, 51.77], [51.67, 51.76], [51.8, 51.75], [51.94, 51.76], [52.09, 51.79], [52.24, 51.84], [52.41, 51.93], [52.59, 52.06], [52.77, 52.22], [52.97, 52.43], [53.17, 52.69], [53.39, 52.99], [53.61, 53.34], [53.85, 53.73], [54.1, 54.16], [54.36, 54.62], [54.63, 55.12], [54.91, 55.65], [55.2, 56.2], [55.51, 56.76], [55.82, 57.34], [56.15, 57.92], [56.49, 58.5], [56.83, 59.09], [57.19, 59.67], [57.56, 60.24], [57.95, 60.8], [58.34, 61.36], [58.74, 61.92], [59.15, 62.47], [59.57, 63.02], [60.0, 63.57], [60.44, 64.13], [60.89, 64.69], [61.34, 65.27], [61.8, 65.87], [62.27, 66.48], [62.75, 67.12], [63.23, 67.78], [63.72, 68.46], [64.21, 69.16], [64.71, 69.89], [65.21, 70.63], [65.72, 71.38], [66.22, 72.14], [66.73, 72.91], [67.24, 73.66], [67.75, 74.41], [68.26, 75.14], [68.77, 75.84], [69.27, 76.51], [69.78, 77.13], [70.28, 77.71], [70.77, 78.24], [71.26, 78.71], [71.75, 79.12], [72.23, 79.47], [72.7, 79.77], [73.16, 80.0], [73.62, 80.18], [74.06, 80.31], [74.5, 80.39], [74.92, 80.43], [75.33, 80.44], [75.73, 80.42], [76.12, 80.39], [76.49, 80.34], [76.85, 80.29], [77.19, 80.25], [77.52, 80.22], [77.83, 80.2], [78.12, 80.2], [78.39, 80.22], [78.65, 80.26], [78.88, 80.32], [79.1, 80.41], [79.29, 80.51], [79.47, 80.62], [79.62, 80.74], [79.75, 80.86], [79.86, 80.98], [79.95, 81.08], [80.01, 81.17], [80.05, 81.24], [80.07, 81.27], [80.06, 81.27], [80.03, 81.22], [79.98, 81.14], [79.9, 81.0], [79.8, 80.82], [79.67, 80.6], [79.52, 80.32], [79.34, 80.01], [79.14, 79.65], [78.91, 79.26], [78.66, 78.85], [78.39, 78.4], [78.09, 77.94], [77.76, 77.47], [77.42, 76.99], [77.05, 76.5], [76.65, 76.02], [76.24, 75.54], [75.8, 75.08], [75.34, 74.62], [74.86, 74.16], [74.36, 73.72], [73.84, 73.28], [73.3, 72.85], [72.74, 72.42], [72.16, 71.98], [71.56, 71.53], [70.94, 71.06], [70.31, 70.57], [69.66, 70.06], [69.0, 69.51], [68.32, 68.94], [67.63, 68.32], [66.93, 67.66], [66.22, 66.97], [65.49, 66.23], [64.75, 65.45], [64.01, 64.63], [63.25, 63.78], [62.49, 62.91], [61.72, 62.0], [60.95, 61.09], [60.17, 60.16], [59.38, 59.23], [58.6, 58.3], [57.81, 57.38], [57.02, 56.47], [56.23, 55.59], [55.44, 54.74], [54.65, 53.91], [53.87, 53.12], [53.09, 52.36], [52.31, 51.63], [51.54, 50.94], [50.77, 50.27], [50.01, 49.63], [49.26, 49.02], [48.52, 48.42], [47.79, 47.84], [47.07, 47.27], [46.36, 46.7], [45.66, 46.13], [44.97, 45.55], [44.3, 44.96], [43.64, 44.36], [43.0, 43.75], [42.37, 43.12], [41.76, 42.48], [41.17, 41.82], [40.59, 41.16], [40.03, 40.49], [39.48, 39.83], [38.96, 39.16], [38.46, 38.51], [37.97, 37.88], [37.51, 37.26], [37.06, 36.68], [36.64, 36.14], [36.23, 35.63], [35.85, 35.17], [35.49, 34.76], [35.15, 34.4], [34.83, 34.09], [34.53, 33.83], [34.25, 33.62], [34.0, 33.45], [33.76, 33.33], [33.55, 33.25], [33.36, 33.2], [33.19, 33.18], [33.04, 33.18], [32.92, 33.2], [32.81, 33.22], [32.72, 33.25], [32.66, 33.28], [32.61, 33.31], [32.58, 33.32], [32.58, 33.33], [32.59, 33.32], [32.62, 33.3], [32.66, 33.28], [32.73, 33.24], [32.81, 33.2], [32.91, 33.17], [33.02, 33.14], [33.15, 33.11], [33.29, 33.11], [33.45, 33.13], [33.62, 33.17], [33.8, 33.24], [34.0, 33.35], [34.21, 33.5], [34.43, 33.68], [34.66, 33.91], [34.89, 34.17], [35.14, 34.47], [35.4, 34.81], [35.66, 35.18], [35.93, 35.57], [36.21, 35.99], [36.49, 36.42], [36.78, 36.85], [37.07, 37.29], [37.36, 37.73], [37.66, 38.15], [37.96, 38.55], [38.26, 38.93], [38.57, 39.29], [38.87, 39.62], [39.17, 39.92], [39.48, 40.19], [39.78, 40.43], [40.08, 40.64], [40.38, 40.82], [40.67, 40.99], [40.96, 41.14], [41.25, 41.28], [41.53, 41.41], [41.81, 41.54], [42.08, 41.68], [42.35, 41.83], [42.61, 42.0], [42.87, 42.18], [43.11, 42.38], [43.36, 42.61], [43.59, 42.86], [43.82, 43.13], [44.04, 43.42], [44.26, 43.73], [44.46, 44.05], [44.66, 44.38], [44.85, 44.72], [45.03, 45.05], [45.21, 45.37], [45.37, 45.68], [45.53, 45.97]]
 const x=i=>32+420*i/600,y=v=>195-v*1.84
 for(let v=0;v<=100;v+=25)$('#grid').innerHTML+='<path d="M32 '+y(v)+'H452"/><text stroke="none" fill="#b8cac9" font-size="11" x="3" y="'+(y(v)+4)+'">'+v+'</text>'
