@@ -200,14 +200,45 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 .study{color:white;padding:clamp(15px,3vw,32px);border-radius:24px;align-self:start}.study table{width:100%;font-size:clamp(11px,1.4vw,16px);border-collapse:collapse;text-align:right}.study :is(td,th){padding:14px 0;border-bottom:1px solid #ffffff36}.study th:first-child{text-align:left}.study strong{font-size:32px;color:#94e0cd}.study p{color:#e0ebff;font-size:15px;margin:12px 0}.study summary{cursor:pointer;color:#98e0cf;margin-top:18px}
 @media(max-width:640px){#top header nav{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}#top .hero .actions{display:grid;grid-template-columns:auto auto;justify-content:start;gap:13px 24px;justify-items:center}}
 @media print{#top{--fg:black;--soft:black;--accent:#10534e;background:white}#mode,.save{display:none}}
-</style><div class="dark" id="top"><div class="wrap">
+</style><style>
+#top{position:relative;isolation:isolate;background:radial-gradient(ellipse at 76% 23%,#17505b 0,transparent 49%),linear-gradient(130deg,#081321,#0d223a)}
+#top:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#b0dae00d 1px,transparent 1px),linear-gradient(90deg,#b0dae00d 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000)}
+#top .hero h1 span{background:linear-gradient(115deg,#a8f0d6,#76cded);background-clip:text;color:transparent}
+#top.day .hero h1 span{color:#116b67}
+#reading{position:fixed;inset:0 auto auto 0;width:100%;height:4px;background:linear-gradient(90deg,#3bbca4,#74b7ef);transform:scaleX(0);transform-origin:left;z-index:50}
+#jump{position:fixed;bottom:18px;right:18px;border-radius:50%;height:45px;width:45px;background:#10283c;color:white;box-shadow:0 5px 22px #0e254941;z-index:9;font-size:20px;text-align:center;line-height:45px}
+#jump[hidden]{display:none}
+#focuses{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+#focuses button{color:var(--fg);border:1px solid var(--edge);padding:8px 11px;border-radius:9px;background:transparent;font:700 12px Manrope,Arial}
+#focuses button[aria-pressed=true]{background:var(--accent);color:#092636}
+#top.day #focuses button[aria-pressed=true]{color:white}
+#top .hero #story{min-height:5.2em;font-size:15px;line-height:1.65}
+#spotlight{box-shadow:0 0 0 6px #a1e3df0b,0 26px 54px -20px #0008}
+#top .hero{padding-block:42px}
+#spotlight .slide img{filter:saturate(.86)}
+#rail img{transition:filter .3s}
+#top .hero .lime{border-radius:12px}
+#lab{margin:0 0 46px;padding-top:34px}
+#lab figure{background:linear-gradient(135deg,#102239,#13525a);box-shadow:0 12px 28px #19374720}
+#lab .bench{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+#lab .bench button,#lab .bench select{border:1px solid #bfdbd5;padding:9px 13px;background:white;color:#11534b;font:700 13px Arial;border-radius:10px;cursor:pointer}
+#lab .bench button:first-child{background:#145c58;color:white}
+#verdict{display:block;font-size:14px;font-weight:bold;margin:13px 0;color:#16645b}
+#verdict[data-fail=true]{color:#a84316}
+#cards .copy{border-top:1px solid #14324812}
+#cards .actions a.btn{border-radius:11px}
+#cards article{border-radius:20px}
+#demo #shareDemo{width:auto;font-size:13px;padding:9px 12px;border-radius:10px}
+@media(max-width:600px){#top .hero{padding-block:24px}#focuses button{padding:7px 8px;font-size:11px}#top .hero #story{min-height:0}#demo div{flex-wrap:wrap}#lab{padding-top:18px}}
+</style><div id="reading" aria-hidden="true"></div><a href="#top" id="jump" aria-label="Back to top" hidden>↑</a><div class="dark" id="top"><div class="wrap">
 <header><a class="logo" href="#top" aria-label="Muhammad Salman home">MS</a>
-<nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#thesis">Thesis</a><a href="resume.html">Résumé</a></nav>
+<nav><a href="#playground">Live lab</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#thesis">Thesis</a><a href="resume.html">Résumé</a></nav>
 <div><button id="mode" aria-label="Switch to light header">☀</button><a class="btn outline" href="#contact">Contact me</a></div></header>
 <main class="hero"><div><div class="badge"><span class="dot"></span>Open to work · Germany, Austria &amp; Switzerland</div>
 <h1>Muhammad<br><span>Salman.</span></h1>
 <h3>Automotive software &amp; full-stack engineer</h3>
-<p>I build automotive test tools, simulation dashboards and data pipelines with C# and Python. Explore my work in vehicle diagnostics, logistics and machine learning.</p>
+<div id="focuses" role="group" aria-label="Explore my experience"><button aria-pressed="true">Automotive</button><button aria-pressed="false">C# &amp; APIs</button><button aria-pressed="false">Data &amp; AI</button></div>
+<p id="story" aria-live="polite">At IAV I built tools for automotive testing. At TU Chemnitz I connected a driving simulator to Python and tracked each vehicle’s results across parallel runs.</p>
 <div class="actions"><a class="btn lime" href="#work">View projects ↓</a><a class="cvlink" href="Muhammad_Salman_Resume.pdf" download>Résumé ↓</a><a href="https://www.linkedin.com/in/muhammad-salman-9401b498/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2M5 9v10h3V9zm1.5-5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M10 9v10h3v-5.2c0-3 4-3.3 4 0V19h3v-6c0-5-5-5-7-2.7V9Z" fill-rule="evenodd"/></svg>LinkedIn</a><a href="https://github.com/salmankm9202"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.6V20c-3 .6-3.7-1.3-3.7-1.3-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.5 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3 1a10 10 0 0 1 5.6 0c2.1-1.3 3-1 3-1 .6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5 5.5.4.3.7 1 .7 2v2.9c0 .4.2.7.8.6A11 11 0 0 0 12 1Z"/></svg>GitHub</a></div>
 </div>
 <div id="spotlight" role="region" aria-roledescription="carousel" aria-label="Featured engineering projects" tabindex="0">
@@ -230,14 +261,11 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 <div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M1 9l11-6 11 6-11 6-11-6Zm4 3v6q7 5 14 0v-6m3-2v7"/></svg><small>Qualification</small><b>M.Sc. Automotive Software Engineering</b></div></div>
 </div></div>
 <div class="wrap">
-<section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Project showcase</h2>
-<p class="lead">Twelve interactive demos, from fleet monitoring to air-quality prediction. Each project includes source code and synthetic data.</p>
-<input type="search" id="projectSearch" placeholder="Search by project, skill or tool" aria-label="Search projects"><span id="counter" role="status"></span><div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button><button aria-pressed="false">Saved</button></div>
-<div id="cards" class="grid"></div>
-<div id="lab"><div><div class="eyebrow">Interactive example · DriveSpec</div>
+<section id="playground"><div id="lab"><div><div class="eyebrow">Interactive example · DriveSpec</div>
 <h2>When does a speed mismatch matter?</h2>
-<p>At 15 seconds, the simulated vehicle is 10.74 km/h below its target. Move the slider to inspect the difference, then open DriveSpec to see which deviations lasted long enough to fail the test.</p>
-<a class="btn" href="DriveSpec.html">Explore validation results →</a></div><figure><div class="row"><small>DriveSpec / Synthetic data</small><output id="time"></output></div>
+<p>Play a simulated drive and set an error limit. A sample falls outside the limit when the measured speed differs from its target by more than your chosen tolerance.</p>
+<div class="bench"><button id="playDrive">▶ Play drive</button><select id="tolerance" aria-label="Speed error tolerance"><option value="3">± 3 km/h</option><option value="5" selected>± 5 km/h</option><option value="10">± 10 km/h</option></select><button id="findPeak">Peak error</button></div><output id="verdict"></output>
+<a href="DriveSpec.html" style="color:#116b67;font-weight:750">Explore DriveSpec →</a></div><figure><div class="row"><small>DriveSpec / Synthetic data</small><output id="time"></output></div>
 <div class="row" style="margin-top:14px"><b>Speed tracking</b><small>km/h</small></div>
 <svg viewBox="0 0 470 223" role="img" aria-label="Target and measured speed over sixty seconds">
 <g stroke="#ffffff22" id="grid"></g>
@@ -248,7 +276,11 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 <div class="row"><figcaption>┄ Target &nbsp; <span style="color:#bcf394">━ Measured</span></figcaption><output id="delta"></output></div>
 <input aria-label="Inspect drive time" type="range" min="0" max="600" value="150">
 <div class="row"><figcaption>Drag to inspect the error.</figcaption><a href="DriveSpec.html">Open demo →</a></div>
-</figure></div>
+</figure></div></section><section id="work"><div class="eyebrow">01 &nbsp; / &nbsp; Selected work</div><h2>Project showcase</h2>
+<p class="lead">Twelve interactive demos, from fleet monitoring to air-quality prediction. Each project includes source code and synthetic data.</p>
+<input type="search" id="projectSearch" placeholder="Search by project, skill or tool" aria-label="Search projects"><span id="counter" role="status"></span><div class="filters" aria-label="Filter projects"><button aria-pressed="true">All projects</button><button aria-pressed="false">Automotive</button><button aria-pressed="false">Data &amp; ML</button><button aria-pressed="false">Logistics</button><button aria-pressed="false">Saved</button></div>
+<div id="cards" class="grid"></div>
+
 </section>
 <section id="thesis" class="two"><div class="intro"><div class="eyebrow">Master’s thesis · TU Chemnitz</div><h2>Detecting rare pollution events</h2><p>High pollution readings were rare in the historical data. Could a model catch more of them without raising too many false alarms?</p><p>I connected SmartCityCloud to the university’s compute server through a REST API. I compared a Random Forest baseline with two methods that generate extra examples of rare events during training.</p><a class="btn" href="resume.html">View résumé →</a></div>
 <div class="study"><strong>42 → 17</strong><p>Missed events on the test set after applying SMOTE</p>
@@ -305,7 +337,7 @@ form input,form textarea,select{background:#f7f9ff;border-color:#d1dbef}
 <div class="actions"><button class="btn" type="submit">Open email draft →</button><button type="button" id="copy">Copy message</button></div>
 <p>Opens your email app for review. Send the message there, or copy it into your preferred email service.</p><output id="status" role="status"></output></form></section>
 <footer class="wrap"><span>Muhammad Salman · Hannover, Germany</span><button onclick="window.print()">Print profile</button><a href="#top">Back to top ↑</a></footer></div>
-<dialog id="demo" aria-labelledby="demoTitle"><div><strong id="demoTitle"></strong><a id="expand" href="#">Full page ↗</a><button id="exitDemo" aria-label="Close demo">×</button></div><iframe id="frame" title="Interactive demo"></iframe></dialog><script>
+<dialog id="demo" aria-labelledby="demoTitle"><div><strong id="demoTitle"></strong><button id="shareDemo">Copy link</button><a id="expand" href="#">Full page ↗</a><button id="exitDemo" aria-label="Close demo">×</button></div><iframe id="frame" title="Interactive demo"></iframe></dialog><script>
 
 const $=s=>document.querySelector(s)
 function scene(n){
@@ -508,6 +540,41 @@ $('#copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(text);$('#status').textContent='Copied. Paste into your email app to send.'}
  catch{$('#status').textContent=text;$('#status').style.whiteSpace='pre-wrap'}
 }
+
+const stories=[
+ [0,$('#story').textContent],
+ [2,'I built .NET Core APIs for simulation data at TU Chemnitz and developed SQL reporting features at BankIslami. Explore TraceMatrixLab to see how test results link back to requirements.'],
+ [5,'My master’s thesis examined rare pollution events. SMOTE reduced missed events from 42 to 17 on the test set, with lower precision. AirShiftML is a separate synthetic demo.']]
+document.querySelectorAll('#focuses button').forEach((b,i)=>b.onclick=()=>{
+ document.querySelectorAll('#focuses button').forEach(x=>x.setAttribute('aria-pressed',x===b))
+ $('#story').textContent=stories[i][1];display(stories[i][0],true)
+})
+function progress(){
+ $('#reading').style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')'
+ $('#jump').hidden=scrollY<innerHeight
+}
+window.addEventListener('scroll',progress,{passive:true});progress()
+const dial=$('input[type=range]'),limit=$('#tolerance'),verdict=$('#verdict'),play=$('#playDrive')
+const errors=data.map(([a,b])=>Math.abs(Math.round(a*100)-Math.round(b*100))/100)
+let driveTimer
+function assess(){
+ const err=errors[+dial.value],over=err>+limit.value
+ verdict.dataset.fail=over
+ verdict.textContent=(over?'Outside limit':'Within limit')+' · '+err.toFixed(2)+' km/h error · '+errors.filter(e=>e>+limit.value).length+' of '+errors.length+' samples outside'
+}
+function pauseDrive(){clearInterval(driveTimer);driveTimer=null;play.textContent='▶ Play drive'}
+function seek(n){dial.value=n;dial.oninput();assess()}
+dial.addEventListener('input',()=>{pauseDrive();assess()});limit.onchange=assess;assess()
+$('#findPeak').onclick=()=>{pauseDrive();seek(errors.indexOf(Math.max(...errors)))}
+play.onclick=()=>{if(driveTimer)return pauseDrive();if(+dial.value>=600)seek(0);play.textContent='Ⅱ Pause';driveTimer=setInterval(()=>{seek(+dial.value+1);if(+dial.value>=600)pauseDrive()},50)}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseDrive()})
+$('#shareDemo').onclick=async()=>{
+ const link=new URL(location.href);link.hash='demo-'+$('#demoTitle').textContent
+ try{await navigator.clipboard.writeText(link.href);$('#shareDemo').textContent='Copied';setTimeout(()=>$('#shareDemo').textContent='Copy link',1600)}catch{prompt('Project link',link.href)}
+}
+function directDemo(){const id=location.hash.slice(6);if(location.hash.startsWith('#demo-')&&projects.some(p=>p[0]===id)&&!dialog.open)launch(id)}
+dialog.addEventListener('close',()=>{if(location.hash.startsWith('#demo-'))history.replaceState(null,'',location.pathname+location.search+'#work')})
+window.addEventListener('hashchange',directDemo);directDemo()
 </script></html>
 
 
