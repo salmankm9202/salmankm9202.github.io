@@ -117,7 +117,7 @@ const stack = [
   "Figma · Storybook · CSS",
   "Playwright · Pytest · GitHub Actions",
 ];
-const pics = ["alps", "studio", "pass"];
+const pics = ["prism", "studio", "pass"];
 const heads = [
   [
     "Software built/for real life",
@@ -163,6 +163,7 @@ function App() {
     [slide, show] = useState(0),
     [service, choose] = useState(""),
     [scrolled, scroll] = useState(false);
+  const [plan, prepare] = useState([]);
   const nav = {
     home: tr("Home|Start|Accueil|Home"),
     capabilities: tr("Services|Leistungen|Services|Servizi"),
@@ -184,7 +185,7 @@ function App() {
       paths.map((p, i) => [p, services[i][lang].split("|")[0]]),
     ),
   };
-  const here = labels[page] ? page : "home",
+  const here = Object.hasOwn(labels, page) ? page : "home",
     home = here === "home",
     id = paths.indexOf(here);
   useEffect(() => {
@@ -384,7 +385,24 @@ function App() {
       <main key={here}>
         {home ? (
           <>
-            <section className="hero">
+            <section
+              className={"hero slide" + slide}
+              onTouchStart={(e) => {
+                let t = e.touches[0];
+                e.currentTarget.dataset.start = [t.clientX, t.clientY].join(
+                  ",",
+                );
+              }}
+              onTouchEnd={(e) => {
+                const [x, y] = e.currentTarget.dataset.start
+                    .split(",")
+                    .map(Number),
+                  t = e.changedTouches[0],
+                  dx = t.clientX - x;
+                if (Math.abs(dx) > 65 && Math.abs(t.clientY - y) < 45)
+                  show((slide + (dx < 0 ? 1 : 2)) % 3);
+              }}
+            >
               <img
                 key={slide}
                 className="back"
@@ -400,7 +418,9 @@ function App() {
                     )}
                   </small>
                   <h1>
-                    {heads[slide][lang].replace("/", "\n")}
+                    {heads[slide][lang].split("/")[0]}
+                    <br />
+                    <i>{heads[slide][lang].split("/")[1]}</i>
                     <em>.</em>
                   </h1>
                   <p>{descriptions[slide][lang]}</p>
@@ -432,15 +452,12 @@ function App() {
                   <button
                     className="down"
                     onClick={() =>
-                      document
-                        .querySelector(".services")
-                        .scrollIntoView({
-                          behavior: matchMedia(
-                            "(prefers-reduced-motion: reduce)",
-                          ).matches
-                            ? "instant"
-                            : "smooth",
-                        })
+                      document.querySelector(".services").scrollIntoView({
+                        behavior: matchMedia("(prefers-reduced-motion: reduce)")
+                          .matches
+                          ? "instant"
+                          : "smooth",
+                      })
                     }
                   >
                     <MoveDown size={17} />
@@ -465,39 +482,6 @@ function App() {
                 </div>
               </div>
             </section>
-            <section className="wrap services block">
-              <small>{nav.capabilities}</small>
-              <div className="row">
-                <h2>
-                  {tr(
-                    "What we build|Was wir entwickeln|Nos métiers|Cosa creiamo",
-                  )}
-                  <em>.</em>
-                </h2>
-                {button(
-                  tr(
-                    "All services|Alle Leistungen|Tous les services|Tutti i servizi",
-                  ),
-                  "capabilities",
-                  "link",
-                )}
-              </div>
-              {cards}
-            </section>
-            <div className="wrap">{work}</div>
-            <section className="wrap block">
-              <small>{nav.approach}</small>
-              <div className="row">
-                <h2>
-                  {tr(
-                    "How we work|So arbeiten wir|Notre approche|Come lavoriamo",
-                  )}
-                  <em>.</em>
-                </h2>
-                {button(nav.approach, "approach", "link")}
-              </div>
-              {process}
-            </section>
             <div className="stack">
               {[
                 siReact,
@@ -515,6 +499,39 @@ function App() {
                 </span>
               ))}
             </div>
+            <section className="wrap services block">
+              <small>{nav.capabilities}</small>
+              <div className="row">
+                <h2>
+                  {tr(
+                    "What we build|Was wir entwickeln|Nos métiers|Cosa creiamo",
+                  )}
+                  <em>.</em>
+                </h2>
+                {button(
+                  tr(
+                    "All services|Alle Leistungen|Tous les services|Tutti i servizi",
+                  ),
+                  "capabilities",
+                  "link",
+                )}
+              </div>
+              <Planner {...{ tr, lang, labels, choose, prepare }} />
+            </section>
+            <div className="wrap">{work}</div>
+            <section className="wrap block">
+              <small>{nav.approach}</small>
+              <div className="row">
+                <h2>
+                  {tr(
+                    "How we work|So arbeiten wir|Notre approche|Come lavoriamo",
+                  )}
+                  <em>.</em>
+                </h2>
+                {button(nav.approach, "approach", "link")}
+              </div>
+              {process}
+            </section>
             <section className="wrap block split">
               <h2>
                 FAQ<em>.</em>
@@ -593,7 +610,10 @@ function App() {
                     <a
                       className="btn"
                       href="#contact"
-                      onClick={() => choose(String(id))}
+                      onClick={() => {
+                        prepare([]);
+                        choose(String(id));
+                      }}
                     >
                       {start}
                       <ArrowUpRight />
@@ -631,7 +651,7 @@ function App() {
                     "Ostrotic Technologies is an independent Swiss technology brand. We design and engineer software for teams that need a better way to manage everyday work.|Ostrotic Technologies ist eine unabhängige Schweizer Technologiemarke. Wir entwickeln Software, die Teams im Arbeitsalltag unterstützt.|Ostrotic Technologies est une marque technologique suisse indépendante. Nous concevons des logiciels qui facilitent le travail quotidien.|Ostrotic Technologies è un marchio tecnologico svizzero indipendente. Creiamo software per facilitare il lavoro quotidiano.",
                   ),
                 )}
-                <img className="banner" src="studio.webp" alt="" />
+                <img className="banner" src="city.webp" alt="" />
                 <h2>
                   {tr(
                     "Our process|Unser Prozess|Notre méthode|Il nostro metodo",
@@ -668,8 +688,9 @@ function App() {
                     {email}
                     <ArrowUpRight size={17} />
                   </a>
+                  <LocationCard tr={tr} />
                 </div>
-                <Inquiry {...{ tr, lang, service, choose }} />
+                <Inquiry {...{ tr, lang, service, choose, plan, prepare }} />
               </div>
             )}
             {here === "privacy" && (
@@ -709,6 +730,13 @@ function App() {
               {button(start, "contact")}
             </div>
           )}
+          <div className="office">
+            <a href={directions} target="_blank" rel="noreferrer">
+              <MapPin size={18} />
+              {address} ↗
+            </a>
+            <a href={"mailto:" + email}>{email}</a>
+          </div>
           <div className="foot">
             <Logo />
             {Object.entries({ ...nav, contact, privacy }).map(([k, v]) => (
@@ -888,9 +916,174 @@ function Tools({ tr }) {
     </section>
   );
 }
-function Inquiry({ tr, lang, service, choose }) {
+const address = "Riethofstrasse 10b, 8152 Glattbrugg, Zürich, Switzerland";
+const directions =
+  "https://www.google.com/maps/dir/?api=1&destination=Riethofstrasse%2010b%2C%208152%20Glattbrugg%2C%20Switzerland";
+function LocationCard({ tr }) {
+  const [now, time] = useState(new Date()),
+    [copied, ack] = useState(false);
+  useEffect(() => {
+    const id = setInterval(() => time(new Date()), 15000);
+    return () => clearInterval(id);
+  }, []);
+  return (
+    <section className="place">
+      <div className="scene">
+        <Clock3 size={16} />
+        Zürich ·{" "}
+        {now.toLocaleTimeString("de-CH", {
+          timeZone: "Europe/Zurich",
+          hour: "2-digit",
+          minute: "2-digit",
+        })}
+      </div>
+      <div>
+        <address>
+          <MapPin /> Riethofstrasse 10b
+          <br />
+          8152 Glattbrugg, Zürich
+          <br />
+          Switzerland
+        </address>
+        <div className="actions">
+          <a href={directions} target="_blank" rel="noreferrer">
+            {tr("Directions|Anfahrt|Itinéraire|Indicazioni")} ↗
+          </a>
+          <button
+            type="button"
+            onClick={async () => {
+              try {
+                await navigator.clipboard.writeText(address);
+                ack(true);
+                setTimeout(() => ack(false), 2400);
+              } catch {
+                window.prompt(
+                  tr(
+                    "Copy address|Adresse kopieren|Copier l’adresse|Copia indirizzo",
+                  ),
+                  address,
+                );
+              }
+            }}
+            aria-live="polite"
+          >
+            {copied
+              ? tr("Copied ✓|Kopiert ✓|Copié ✓|Copiato ✓")
+              : tr(
+                  "Copy address|Adresse kopieren|Copier l’adresse|Copia indirizzo",
+                )}
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}
+function Planner({ tr, lang, labels, choose, prepare }) {
+  const [selected, pick] = useState([0]),
+    [focus, view] = useState(0);
+  const Icon = icons[focus];
+  return (
+    <div className="planner">
+      <div className="choices">
+        <h3>
+          {tr(
+            "What do you need?|Was benötigen Sie?|Votre besoin|Di cosa hai bisogno?",
+          )}
+        </h3>
+        <p>
+          {tr(
+            "Choose one or more services to create your brief.|Wählen Sie Leistungen für Ihre Anfrage aus.|Choisissez un ou plusieurs services pour votre demande.|Scegli uno o più servizi per la tua richiesta.",
+          )}
+        </p>
+        {paths.map((k, i) => (
+          <button
+            key={k}
+            aria-pressed={selected.includes(i)}
+            onClick={() => {
+              let next = selected.includes(i)
+                ? selected.filter((j) => j !== i)
+                : [...selected, i];
+              pick(next);
+              view(next.includes(i) ? i : (next.at(-1) ?? i));
+            }}
+          >
+            <span>{num(i)}</span>
+            {labels[k]}
+            {selected.includes(i) ? <Check /> : <Plus />}
+          </button>
+        ))}
+      </div>
+      <div className="scope">
+        <small>
+          {tr(
+            "Suggested scope|Projektumfang|Périmètre proposé|Ambito proposto",
+          )}{" "}
+          · {selected.length}/6
+        </small>
+        {selected.length > 0 ? (
+          <>
+            <div key={focus} className="preview">
+              <Icon size={36} />
+              <h3>{labels[paths[focus]]}</h3>
+              <p>{services[focus][lang].split("|")[1]}</p>
+              {detail[focus][lang].split("|").map((s) => (
+                <div key={s}>
+                  <CircleCheck size={17} />
+                  {s}
+                </div>
+              ))}
+              <a href={"#" + paths[focus]}>
+                {tr("Service details|Details|Détails|Dettagli")} ↗
+              </a>
+            </div>
+            <a
+              className="btn"
+              href="#contact"
+              onClick={() => {
+                choose(String(selected[0]));
+                prepare(selected);
+              }}
+            >
+              {tr(
+                "Create my brief|Anfrage erstellen|Créer ma demande|Crea la richiesta",
+              )}{" "}
+              <ArrowRight />
+            </a>
+          </>
+        ) : (
+          <p>
+            {tr(
+              "Select a service to begin.|Bitte Leistung auswählen.|Sélectionnez un service.|Seleziona un servizio.",
+            )}
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}
+function Inquiry({ tr, lang, service, choose, plan, prepare }) {
   const [state, set] = useState(""),
     [draft, save] = useState("");
+  const reviewing = ["review", "error", "busy"].includes(state);
+  const formRef = React.useRef(null);
+  const [brief, update] = useState(() =>
+    plan
+      .map(
+        (i) =>
+          services[i][lang].split("|")[0] +
+          "\n" +
+          detail[i][lang]
+            .split("|")
+            .map((s) => "• " + s)
+            .join("\n"),
+      )
+      .join("\n\n"),
+  );
+  useEffect(() => {
+    if (state === "review" || state === "sent" || state === "error")
+      formRef.current?.scrollIntoView({ block: "start" });
+  }, [state]);
+
   async function submit(e) {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(e.currentTarget));
@@ -899,13 +1092,31 @@ function Inquiry({ tr, lang, service, choose }) {
       set("invalid");
       return;
     }
-    data.service = services[service]?.[0].split("|")[0] || "General inquiry";
+    data.service =
+      services[service]?.[lang].split("|")[0] ||
+      tr(
+        "General inquiry|Allgemeine Anfrage|Demande générale|Richiesta generale",
+      );
     save(
       Object.entries(data)
         .filter(([k]) => k !== "_honey")
-        .map(([k, v]) => k + " — " + v)
+        .map(
+          ([k, v]) =>
+            (({
+              name: tr("Name|Name|Nom|Nome"),
+              email: "Email",
+              company: tr("Company|Firma|Entreprise|Azienda"),
+              service: tr("Service|Leistung|Service|Servizio"),
+              budget: "Budget (CHF)",
+              target: tr("Launch|Zieltermin|Lancement|Lancio"),
+              message: tr("Project|Projekt|Projet|Progetto"),
+            })[k] || k) +
+            " — " +
+            (v || "—"),
+        )
         .join("\n"),
     );
+    if (state === "error") return;
     if (state !== "review") {
       set("review");
       return;
@@ -926,7 +1137,7 @@ function Inquiry({ tr, lang, service, choose }) {
             _subject: "Ostrotic • " + data.service,
             _template: "table",
           }),
-          signal: AbortSignal.timeout(10500),
+          signal: AbortSignal.timeout(40000),
         },
       );
       const result = await r.json();
@@ -943,7 +1154,7 @@ function Inquiry({ tr, lang, service, choose }) {
   }
   if (state === "sent")
     return (
-      <div role="status">
+      <div ref={formRef} role="status" style={{ scrollMarginTop: 120 }}>
         <Check />
         <h3>
           {tr(
@@ -954,6 +1165,8 @@ function Inquiry({ tr, lang, service, choose }) {
           className="btn"
           onClick={() => {
             choose("");
+            prepare([]);
+            update("");
             set("");
           }}
         >
@@ -962,8 +1175,25 @@ function Inquiry({ tr, lang, service, choose }) {
       </div>
     );
   return (
-    <form onSubmit={submit} onChange={() => state !== "busy" && set("")}>
+    <form
+      ref={formRef}
+      className={reviewing ? "reviewing" : ""}
+      onSubmit={submit}
+      onChange={() => state !== "busy" && set("")}
+    >
       <fieldset disabled={state === "busy"}>
+        <div className="wide stage">
+          <small>{reviewing ? "02 / 02" : "01 / 02"}</small>
+          <h3>
+            {reviewing
+              ? tr(
+                  "Review your inquiry|Anfrage prüfen|Vérifier la demande|Verifica richiesta",
+                )
+              : tr(
+                  "Project details|Projektdetails|Votre projet|Dettagli progetto",
+                )}
+          </h3>
+        </div>
         <input name="_honey" type="hidden" />
         <label>
           {tr("Your name|Ihr Name|Nom|Nome")} *
@@ -1013,13 +1243,25 @@ function Inquiry({ tr, lang, service, choose }) {
         </label>
         <label>
           {tr("Target launch|Zieltermin|Date de lancement|Data di lancio")}
-          <input type="date" name="target" />
+          <input
+            type="date"
+            name="target"
+            min={new Date().toLocaleDateString("sv-SE")}
+          />
         </label>
         <label className="wide">
           {tr(
             "Tell us about your project|Ihr Projekt|Votre projet|Il tuo progetto",
           )}{" "}
-          *<textarea required name="message" rows="4" maxLength="1400" />
+          *
+          <textarea
+            value={brief}
+            onChange={(e) => update(e.target.value)}
+            required
+            name="message"
+            rows="4"
+            maxLength="3500"
+          />
         </label>
         <p className="wide">
           {tr(
@@ -1036,6 +1278,19 @@ function Inquiry({ tr, lang, service, choose }) {
         {["review", "error", "busy"].includes(state) && (
           <div className="wide review">
             <pre>{draft}</pre>
+            <button
+              type="button"
+              className="link edit"
+              onClick={() => {
+                set("");
+                requestAnimationFrame(() =>
+                  formRef.current?.querySelector("[name=name]").focus(),
+                );
+              }}
+            >
+              <ArrowLeft size={16} />
+              {tr("Edit details|Angaben ändern|Modifier|Modifica")}
+            </button>
             <a
               className="link"
               href={
@@ -1074,7 +1329,11 @@ function Inquiry({ tr, lang, service, choose }) {
             </a>
           </div>
         )}
-        <button className="btn wide">
+        <button
+          className="btn wide"
+          hidden={state === "error"}
+          disabled={state === "error"}
+        >
           {state === "busy"
             ? "…"
             : state !== "review"

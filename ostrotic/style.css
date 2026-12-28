@@ -864,3 +864,263 @@ footer p {
     transition: none !important;
   }
 }
+@font-face {
+  font-family: Instrument;
+  src: url(serif.woff2);
+  font-style: italic;
+  font-display: swap;
+}
+.copy h1 i {
+  font:
+    italic 1.14em/0.95 Instrument,
+    serif;
+  letter-spacing: -0.035em;
+  background: none;
+  box-shadow: none;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+}
+.slide0:after {
+  background:
+    linear-gradient(90deg, #020d1ca6, transparent 69%),
+    linear-gradient(#01132866, transparent 29%, transparent 62%, #010916cc);
+}
+.stack {
+  background: white;
+  border-bottom: 1px solid var(--line);
+  color: #354555;
+  padding-block: 34px;
+}
+.stack svg {
+  fill: currentColor;
+}
+.planner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+  margin-top: 40px;
+}
+.choices {
+  padding: 20px 0;
+  align-self: center;
+}
+.choices h3,
+.stage h3 {
+  margin: 0;
+}
+.choices button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  font-size: clamp(17px, 1.5vw, 26px);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  text-align: left;
+  gap: 18px;
+  border-bottom: 1px solid var(--line);
+  padding: 15px 0;
+}
+.choices button span {
+  font: 13px monospace;
+  color: #667483;
+}
+.choices button svg {
+  margin-left: auto;
+  background: #e7edeb;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  flex: none;
+}
+.choices button[aria-pressed="true"] svg,
+.choices button:hover svg {
+  background: var(--lime);
+}
+.choices button:hover {
+  padding-left: 8px;
+}
+.scope {
+  border-radius: 28px;
+  background:
+    linear-gradient(120deg, #06192afc, #06192ad1),
+    url(alps.webp) center/cover;
+  color: white;
+  padding: clamp(24px, 3vw, 56px);
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 26px;
+}
+.scope small,
+.preview > svg,
+.preview div svg {
+  color: var(--lime);
+  flex: none;
+}
+.scope p {
+  color: #cfdae7;
+  margin: 10px 0 20px;
+}
+.preview h3 {
+  font-size: clamp(24px, 2.5vw, 44px);
+  margin: 10px 0;
+}
+.preview div,
+.office a,
+.scene,
+.actions,
+.office {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.preview div {
+  margin: 10px 0;
+}
+.preview a {
+  display: inline-block;
+  margin-top: 15px;
+  border-bottom: 1px solid #ffffff80;
+  font-size: 14px;
+}
+.place {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  margin-top: 32px;
+}
+.place > div {
+  padding: 22px;
+}
+.scene {
+  height: clamp(155px, 15vw, 280px);
+  color: white;
+  background:
+    linear-gradient(transparent 40%, #020b1ed9),
+    url(city.webp) center 54% / cover;
+  align-items: flex-end;
+  font-weight: 750;
+  line-height: 16px;
+}
+address {
+  font-style: normal;
+  line-height: 1.6;
+  font-weight: 720;
+  padding-left: 35px;
+}
+address svg {
+  float: left;
+  margin-left: -35px;
+}
+.actions,
+.office {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+  font-weight: 750;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+}
+.office {
+  border-color: #ffffff30;
+  margin-top: 46px;
+  gap: 20px;
+  color: #e5edf8;
+}
+.office a:hover {
+  color: var(--lime);
+}
+.actions button {
+  background: #edf2f2;
+  border-radius: 30px;
+  padding: 10px 16px;
+}
+.actions button:hover {
+  background: var(--lime);
+}
+form {
+  min-width: 0;
+  box-shadow: 0 24px 70px #0a213309;
+  align-self: start;
+}
+.stage h3 {
+  margin-top: 8px;
+}
+.reviewing fieldset > label,
+.btn[hidden] {
+  display: none;
+}
+.review pre {
+  line-height: 1.7;
+  font-size: 15px;
+}
+.edit {
+  display: flex;
+  width: 100%;
+  margin: 12px 0;
+  border-top: 1px solid #c8d3c6;
+  padding-top: 16px;
+}
+form [role="status"]:not(:empty) {
+  padding: 14px;
+  background: #fff1db;
+  border-radius: 14px;
+}
+@media (max-width: 940px) {
+  .planner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .slide0 .back {
+    object-position: 60% center;
+  }
+  .slide0:after {
+    background:
+      linear-gradient(90deg, #02101fde, transparent),
+      linear-gradient(transparent, #010e2077);
+  }
+}
+@media (max-width: 700px) {
+  .slide0 .back {
+    object-fit: cover;
+    height: 52%;
+    object-position: 84% 45%;
+  }
+  .slide0:after {
+    background: linear-gradient(
+      #010e2199,
+      transparent 17%,
+      #03112011 29%,
+      #031120 52%
+    );
+  }
+  .slide0 .heroInner {
+    align-items: flex-end;
+    padding-top: clamp(240px, 34svh, 390px);
+    padding-bottom: 112px;
+  }
+  .copy h1 {
+    margin: 16px 0 18px;
+  }
+  .copy h1 i {
+    font-size: 1.21em;
+  }
+  .planner {
+    margin-top: 5px;
+  }
+  .place {
+    margin: 20px 0;
+  }
+  .office a {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .office svg {
+    flex: none;
+  }
+}
