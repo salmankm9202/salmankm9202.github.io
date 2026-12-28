@@ -1,16 +1,17 @@
-# Ostrotic Technologies • Studio edition
+# Ostrotic Technologies • Studio edition 4
 
-A React site with 14 addressable views in English, German, French and Italian. Routes use hashes so direct links work on GitHub Pages without a server rewrite.
+A React site with 18 addressable views in English, German, French and Italian. Routes use hashes so direct links work on GitHub Pages without a server rewrite.
 
 ## Setup
-Use Node 20+ and npm. Run `npm ci`, then `npm run build`. Serve this directory with `python3 -m http.server 8000` and visit http://localhost:8000/. Commit site.js after changing app.jsx or copy.js. Static deployment uses the checked-in bundle. To change the recipient edit settings.js. The recipient is public.
+Use Node 20+ and npm. Run `npm ci`, then `npm run build`. Serve this directory with `python3 -m http.server 8000` and visit http://localhost:8000/. Commit site.js after changing app.jsx, expansion.jsx or copy.js. Static deployment uses the checked-in bundle. To change the recipient edit settings.js. The recipient is public.
 
 ## Pages
 - #home — three hero scenes, multi-service brief planner, project preview, process and FAQ
 - #capabilities — service directory
-- #software, #web, #mobile, #integrations, #design, #quality — service details
+- #software, #web, #mobile, #integrations, #design, #quality, #cloud, #data, #support — service details
 - #work — product lab, sprint capacity calculator and release checklist
 - #product — QuickFix Switzerland sample booking. Fictional offers, no payments or reservations.
+- #careers — four fictional roles, no application collection. Update Careers in expansion.jsx when hiring begins. The team image is illustrative.
 - #approach — studio and delivery process
 - #faq, #contact, #privacy — help and inquiries
 - Example localized deep link — ?lang=de#mobile

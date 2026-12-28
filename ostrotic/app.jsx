@@ -35,7 +35,7 @@ import {
 import {
   slides,
   descriptions,
-  services,
+  services as coreServices,
   steps,
   questions,
   languages,
@@ -117,6 +117,15 @@ const stack = [
   "Figma · Storybook · CSS",
   "Playwright · Pytest · GitHub Actions",
 ];
+import { additions, Careers, Industries, Delivery } from "./expansion";
+const services = [...coreServices];
+for (const [path, icon, tools, ...translations] of additions) {
+  paths.push(path);
+  icons.push(icon);
+  stack.push(tools);
+  services.push(translations.map((s) => s.split("|").slice(0, 2).join("|")));
+  detail.push(translations.map((s) => s.split("|").slice(2, 5).join("|")));
+}
 const pics = ["prism", "studio", "pass"];
 const heads = [
   [
@@ -169,6 +178,7 @@ function App() {
     capabilities: tr("Services|Leistungen|Services|Servizi"),
     work: tr("Work|Projekte|Projets|Progetti"),
     approach: tr("About|Über uns|Studio|Studio"),
+    careers: tr("Careers|Karriere|Carrières|Carriere"),
     faq: "FAQ",
   };
   const contact = tr("Contact|Kontakt|Contact|Contatti"),
@@ -464,6 +474,17 @@ function App() {
                     {tr("Scroll to explore|Weiter scrollen|Défiler|Scorri")}
                   </button>
                   <div>
+                    <button
+                      className="nextScene"
+                      onClick={() => show((slide + 1) % 3)}
+                    >
+                      <img src={pics[(slide + 1) % 3] + ".webp"} alt="" />
+                      <span>
+                        {tr("Up next|Weiter|À suivre|Prossima")} / 0
+                        {((slide + 1) % 3) + 1}
+                        <b>{heads[(slide + 1) % 3][lang].replace("/", " ")}.</b>
+                      </span>
+                    </button>
                     {[-1, 1].map((n) => (
                       <button
                         className="circle"
@@ -519,7 +540,8 @@ function App() {
               <Planner {...{ tr, lang, labels, choose, prepare }} />
             </section>
             <div className="wrap">{work}</div>
-            <section className="wrap block">
+            <Industries tr={tr} />
+            <section className="wrap block approachHome">
               <small>{nav.approach}</small>
               <div className="row">
                 <h2>
@@ -532,6 +554,19 @@ function App() {
               </div>
               {process}
             </section>
+            <a href="#careers" className="wrap join teaser">
+              <small>{nav.careers}</small>
+              <h2>
+                {tr("Inside Ostrotic|Bei Ostrotic|Chez Ostrotic|In Ostrotic")}
+                <em>.</em>
+              </h2>
+              <span className="btn">
+                {tr(
+                  "Explore the roles|Rollen ansehen|Voir les métiers|Scopri i ruoli",
+                )}
+                <ArrowUpRight />
+              </span>
+            </a>
             <section className="wrap block split">
               <h2>
                 FAQ<em>.</em>
@@ -541,6 +576,7 @@ function App() {
           </>
         ) : (
           <div className="wrap inner">
+            {here === "careers" && <Careers tr={tr} />}
             {here === "capabilities" && (
               <>
                 {top(
@@ -553,6 +589,7 @@ function App() {
                   ),
                 )}
                 {cards}
+                <Delivery tr={tr} />
               </>
             )}
             {id >= 0 && (
@@ -586,26 +623,24 @@ function App() {
                       {tr("Example project|Beispielprojekt|Exemple|Esempio")}
                     </small>
                     <h3>
-                      {
-                        [
-                          tr(
-                            "Order tracking portal|Auftragsportal|Suivi des commandes|Portale ordini",
-                          ),
-                          tr(
-                            "Multilingual service website|Mehrsprachige Website|Site multilingue|Sito multilingue",
-                          ),
-                          "QuickFix Switzerland",
-                          tr(
-                            "Payment reconciliation API|API für Zahlungsabgleich|API de rapprochement|API di riconciliazione",
-                          ),
-                          tr(
-                            "Booking prototype|Buchungsprototyp|Prototype de réservation|Prototipo prenotazioni",
-                          ),
-                          tr(
-                            "Release readiness dashboard|Release-Dashboard|Tableau de validation|Pannello di rilascio",
-                          ),
-                        ][id]
-                      }
+                      {[
+                        tr(
+                          "Order tracking portal|Auftragsportal|Suivi des commandes|Portale ordini",
+                        ),
+                        tr(
+                          "Multilingual service website|Mehrsprachige Website|Site multilingue|Sito multilingue",
+                        ),
+                        "QuickFix Switzerland",
+                        tr(
+                          "Payment reconciliation API|API für Zahlungsabgleich|API de rapprochement|API di riconciliazione",
+                        ),
+                        tr(
+                          "Booking prototype|Buchungsprototyp|Prototype de réservation|Prototipo prenotazioni",
+                        ),
+                        tr(
+                          "Release readiness dashboard|Release-Dashboard|Tableau de validation|Pannello di rilascio",
+                        ),
+                      ][id] ?? additions[id - 6]?.[3 + lang].split("|")[5]}
                     </h3>
                     <a
                       className="btn"
@@ -622,8 +657,8 @@ function App() {
                 </div>
                 <section className="block">{process}</section>
                 {button(
-                  labels[paths[(id + 1) % 6]],
-                  paths[(id + 1) % 6],
+                  labels[paths[(id + 1) % paths.length]],
+                  paths[(id + 1) % paths.length],
                   "link",
                 )}
               </>
@@ -659,6 +694,7 @@ function App() {
                   <em>.</em>
                 </h2>
                 {process}
+                <Delivery tr={tr} />
                 <br />
                 {button(nav.work, "work", "link")}
               </>
@@ -720,7 +756,7 @@ function App() {
       </main>
       <footer>
         <div className="wrap">
-          {here !== "contact" && (
+          {here !== "contact" && here !== "careers" && (
             <div className="row">
               <h2>
                 {tr(
@@ -730,6 +766,14 @@ function App() {
               {button(start, "contact")}
             </div>
           )}
+          <div className="directory">
+            {paths.map((p, i) => (
+              <a key={p} href={"#" + p}>
+                {labels[p]}
+                <ArrowUpRight size={15} />
+              </a>
+            ))}
+          </div>
           <div className="office">
             <a href={directions} target="_blank" rel="noreferrer">
               <MapPin size={18} />
@@ -1018,7 +1062,7 @@ function Planner({ tr, lang, labels, choose, prepare }) {
           {tr(
             "Suggested scope|Projektumfang|Périmètre proposé|Ambito proposto",
           )}{" "}
-          · {selected.length}/6
+          · {selected.length}/{paths.length}
         </small>
         {selected.length > 0 ? (
           <>
