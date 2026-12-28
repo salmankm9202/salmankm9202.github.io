@@ -1,14 +1,22 @@
-# Ostrotic Technologies
+# Ostrotic Technologies • Alpine edition
 
-Responsive React website with a three-scene gallery, English, German, French and Italian copy, service selector, QuickFix Switzerland concept demo and project inquiry form.
+A React site with 14 addressable views in English, German, French and Italian. Routes use hashes so direct links work on GitHub Pages without a server rewrite.
 
-## Run
-Use Node 20+ and npm. Run `npm ci`, then `npm run build`. Serve the directory with `python3 -m http.server 8000` and open http://localhost:8000/. Commit site.js after editing app.jsx or copy.js. GitHub Pages serves the checked-in assets directly. Link to a language and section using e.g. `?lang=fr#capabilities`.
+## Setup
+Use Node 20+ and npm. Run `npm ci`, then `npm run build`. Serve this directory with `python3 -m http.server 8000` and visit http://localhost:8000/. Commit site.js after changing app.jsx or copy.js. Static deployment uses the checked-in bundle. To change the recipient edit settings.js. The recipient is public.
 
-## Contact
-Edit OSTROTIC_EMAIL in settings.js to change the public recipient. Submit a sample inquiry from the published page and click the FormSubmit activation link in the recipient mailbox (check spam). Repeat after any address change. Verify another submission reaches the inbox. A successful API response indicates service acceptance, not confirmed delivery. The email link works independently. This static site has no database. Review FormSubmit privacy terms, business details and any required legal notices before commercial use.
+## Pages
+- #home — three hero scenes, service links, project preview, process and FAQ
+- #capabilities — service directory
+- #software, #web, #mobile, #integrations, #design, #quality — service details
+- #work — product lab, sprint capacity calculator and release checklist
+- #product — QuickFix Switzerland sample booking. Fictional offers, no payments or reservations.
+- #approach — studio and delivery process
+- #faq, #contact, #privacy — help and inquiries
+- Example localized deep link — ?lang=de#mobile
 
-## Files
-- app.jsx and copy.js contain the UI and localized content. style.css includes responsive and reduced-motion styling.
-- sculpt.py is the optional Blender 4.3 artwork generator. Run from this directory with blender -b -P sculpt.py to regenerate the three WebP assets.
-- Manrope is bundled under the SIL Open Font License. Icons by Lucide and Simple Icons. Technology names and logos belong to their respective owners and imply no endorsement.
+## Inquiry operations
+Select a service and review the brief. A visitor can download the text, open a prepared draft in Gmail or a local email app, or submit via FormSubmit. Email drafts still need the visitor to press Send. FormSubmit requires a one-time recipient activation when setting up an address. Check the recipient inbox and spam folder, activate, then test again. Confirm receipt before relying on the automated route. The site does not store a copy in a database. Review legal registration details, business disclosures, third-party privacy terms and recipient settings before commercial launch.
+
+## Assets
+Original generated Alpine, architecture and road illustrations. Manrope under SIL OFL, Lucide icons, Simple Icons brand marks. Technology logos do not imply endorsement.
